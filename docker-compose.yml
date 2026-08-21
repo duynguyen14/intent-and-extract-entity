@@ -1,0 +1,26 @@
+services:
+  semantic-nlu:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: azs-semantic-nlu:latest
+    container_name: azs-semantic-nlu
+    ports:
+      - "5006:5006"
+    environment:
+      SEMANTIC_NLU_HOST: 0.0.0.0
+      SEMANTIC_NLU_PORT: 5006
+      SEMANTIC_NLU_DATA_DIR: /app/data_goc
+      SEMANTIC_NLU_INTENT_MODEL_DIR: /app/models/intent
+      SEMANTIC_NLU_NER_MODEL_DIR: /app/models/ner
+      SEMANTIC_NLU_TOP_N_CANDIDATES: 3
+      SEMANTIC_NLU_DEVICE: auto
+      PYTHONIOENCODING: utf-8
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped

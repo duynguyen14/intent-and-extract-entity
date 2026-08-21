@@ -1,0 +1,6672 @@
+{
+  "version": "2026-08-15",
+  "module": "VOA",
+  "dictionaries": {
+    "LIST_DAYS": [
+      {
+        "code": "6",
+        "name": {
+          "vi": "6 ngày",
+          "en": "6 days",
+          "zh": "6天"
+        },
+        "aliases": {
+          "vi": [
+            "6 ngày",
+            "6 ngay",
+            "6",
+            "sáu ngày",
+            "sau ngay"
+          ],
+          "en": [
+            "6 days",
+            "6",
+            "six days"
+          ],
+          "zh": [
+            "6天",
+            "6",
+            "六天"
+          ]
+        }
+      },
+      {
+        "code": "10",
+        "name": {
+          "vi": "10 ngày",
+          "en": "10 days",
+          "zh": "10天"
+        },
+        "aliases": {
+          "vi": [
+            "10 ngày",
+            "10 ngay",
+            "10",
+            "mười ngày",
+            "muoi ngay"
+          ],
+          "en": [
+            "10 days",
+            "10",
+            "ten days"
+          ],
+          "zh": [
+            "10天",
+            "10",
+            "十天"
+          ]
+        }
+      },
+      {
+        "code": "15",
+        "name": {
+          "vi": "15 ngày",
+          "en": "15 days",
+          "zh": "15天"
+        },
+        "aliases": {
+          "vi": [
+            "15 ngày",
+            "15 ngay",
+            "15",
+            "mười lăm ngày",
+            "muoi lam ngay"
+          ],
+          "en": [
+            "15 days",
+            "15",
+            "fifteen days"
+          ],
+          "zh": [
+            "15天",
+            "15",
+            "十五天"
+          ]
+        }
+      },
+      {
+        "code": "30",
+        "name": {
+          "vi": "30 ngày",
+          "en": "30 days",
+          "zh": "30天"
+        },
+        "aliases": {
+          "vi": [
+            "30 ngày",
+            "30 ngay",
+            "30",
+            "ba mươi ngày",
+            "ba muoi ngay"
+          ],
+          "en": [
+            "30 days",
+            "30",
+            "thirty days"
+          ],
+          "zh": [
+            "30天",
+            "30",
+            "三十天"
+          ]
+        }
+      }
+    ],
+    "PLACE_OF_RECEIVE_VISA": [
+      {
+        "code": "10",
+        "name": {
+          "vi": "Cảng Vĩnh Long",
+          "en": "Vinh Long Port",
+          "zh": "永隆港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Vĩnh Long",
+            "Cang Vinh Long",
+            "10",
+            "Vĩnh Long",
+            "Vinh Long"
+          ],
+          "en": [
+            "Vinh Long Port",
+            "10",
+            "Vinh Long"
+          ],
+          "zh": [
+            "永隆港",
+            "10",
+            "永隆"
+          ]
+        }
+      },
+      {
+        "code": "100",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Singapore",
+          "en": "Embassy of Vietnam in Singapore",
+          "zh": "越南驻新加坡大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Singapore",
+            "Dai su quan Viet Nam tai Singapore",
+            "100"
+          ],
+          "en": [
+            "Embassy of Vietnam in Singapore",
+            "100"
+          ],
+          "zh": [
+            "越南驻新加坡大使馆",
+            "100"
+          ]
+        }
+      },
+      {
+        "code": "101",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Tan-za-ni-a",
+          "en": "Embassy of Vietnam in Tanzania",
+          "zh": "越南驻坦桑尼亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Tan-za-ni-a",
+            "Dai su quan Viet Nam tai Tan-za-ni-a",
+            "101"
+          ],
+          "en": [
+            "Embassy of Vietnam in Tanzania",
+            "101"
+          ],
+          "zh": [
+            "越南驻坦桑尼亚大使馆",
+            "101"
+          ]
+        }
+      },
+      {
+        "code": "102",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Tây Ban Nha",
+          "en": "Embassy of Vietnam in Spain",
+          "zh": "越南驻西班牙大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Tây Ban Nha",
+            "Dai su quan Viet Nam tai Tay Ban Nha",
+            "102"
+          ],
+          "en": [
+            "Embassy of Vietnam in Spain",
+            "102"
+          ],
+          "zh": [
+            "越南驻西班牙大使馆",
+            "102"
+          ]
+        }
+      },
+      {
+        "code": "103",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Thái Lan",
+          "en": "Embassy of Vietnam in Thailand",
+          "zh": "越南驻泰国大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Thái Lan",
+            "Dai su quan Viet Nam tai Thai Lan",
+            "103"
+          ],
+          "en": [
+            "Embassy of Vietnam in Thailand",
+            "103"
+          ],
+          "zh": [
+            "越南驻泰国大使馆",
+            "103"
+          ]
+        }
+      },
+      {
+        "code": "104",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Thuỵ Sĩ",
+          "en": "Embassy of Vietnam in Switzerland",
+          "zh": "越南驻瑞士大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Thuỵ Sĩ",
+            "Dai su quan Viet Nam tai Thuy Si",
+            "104"
+          ],
+          "en": [
+            "Embassy of Vietnam in Switzerland",
+            "104"
+          ],
+          "zh": [
+            "越南驻瑞士大使馆",
+            "104"
+          ]
+        }
+      },
+      {
+        "code": "105",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Ucraina",
+          "en": "Embassy of Vietnam in Ukraine",
+          "zh": "越南驻乌克兰大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Ucraina",
+            "Dai su quan Viet Nam tai Ucraina",
+            "105"
+          ],
+          "en": [
+            "Embassy of Vietnam in Ukraine",
+            "105"
+          ],
+          "zh": [
+            "越南驻乌克兰大使馆",
+            "105"
+          ]
+        }
+      },
+      {
+        "code": "106",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Uzrbekistan",
+          "en": "Embassy of Vietnam in Uzbekistan",
+          "zh": "越南驻乌兹别克斯坦大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Uzrbekistan",
+            "Dai su quan Viet Nam tai Uzrbekistan",
+            "106"
+          ],
+          "en": [
+            "Embassy of Vietnam in Uzbekistan",
+            "106"
+          ],
+          "zh": [
+            "越南驻乌兹别克斯坦大使馆",
+            "106"
+          ]
+        }
+      },
+      {
+        "code": "107",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Venezuela",
+          "en": "Embassy of Vietnam in Venezuela",
+          "zh": "越南驻委内瑞拉大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Venezuela",
+            "Dai su quan Viet Nam tai Venezuela",
+            "107"
+          ],
+          "en": [
+            "Embassy of Vietnam in Venezuela",
+            "107"
+          ],
+          "zh": [
+            "越南驻委内瑞拉大使馆",
+            "107"
+          ]
+        }
+      },
+      {
+        "code": "108",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Vương quốc Thuỵ Điển",
+          "en": "Embassy of Vietnam in Sweden",
+          "zh": "越南驻瑞典大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Vương quốc Thuỵ Điển",
+            "Dai su quan Viet Nam tai Vuong quoc Thuy Dien",
+            "108"
+          ],
+          "en": [
+            "Embassy of Vietnam in Sweden",
+            "108"
+          ],
+          "zh": [
+            "越南驻瑞典大使馆",
+            "108"
+          ]
+        }
+      },
+      {
+        "code": "109",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Washington -  Hoa Kỳ",
+          "en": "Embassy of Vietnam in Washington - United States",
+          "zh": "越南驻华盛顿 -  美国大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Washington -  Hoa Kỳ",
+            "Dai su quan Viet Nam tai Washington -  Hoa Ky",
+            "109",
+            "đại sứ quán việt nam tại washington - hoa kỳ",
+            "dai su quan viet nam tai washington - hoa ky"
+          ],
+          "en": [
+            "Embassy of Vietnam in Washington - United States",
+            "109"
+          ],
+          "zh": [
+            "越南驻华盛顿 -  美国大使馆",
+            "109",
+            "越南驻华盛顿 - 美国大使馆"
+          ]
+        }
+      },
+      {
+        "code": "11",
+        "name": {
+          "vi": "Cảng Vũng Áng",
+          "en": "Vung Ang Port",
+          "zh": "永昂港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Vũng Áng",
+            "Cang Vung Ang",
+            "11",
+            "Vũng Áng",
+            "Vung Ang"
+          ],
+          "en": [
+            "Vung Ang Port",
+            "11",
+            "Vung Ang"
+          ],
+          "zh": [
+            "永昂港",
+            "11",
+            "永昂"
+          ]
+        }
+      },
+      {
+        "code": "110",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại CHLB Nga",
+          "en": "Embassy of Vietnam in Russia",
+          "zh": "越南驻俄罗斯大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại CHLB Nga",
+            "Dai su quan Viet Nam tai CHLB Nga",
+            "110"
+          ],
+          "en": [
+            "Embassy of Vietnam in Russia",
+            "110"
+          ],
+          "zh": [
+            "越南驻俄罗斯大使馆",
+            "110"
+          ]
+        }
+      },
+      {
+        "code": "111",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Ma rốc",
+          "en": "Embassy of Vietnam in Morocco",
+          "zh": "越南驻摩洛哥大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Ma rốc",
+            "Dai su quan Viet Nam tai Ma roc",
+            "111"
+          ],
+          "en": [
+            "Embassy of Vietnam in Morocco",
+            "111"
+          ],
+          "zh": [
+            "越南驻摩洛哥大使馆",
+            "111"
+          ]
+        }
+      },
+      {
+        "code": "112",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Srilanka",
+          "en": "Embassy of Vietnam in Sri Lanka",
+          "zh": "越南驻斯里兰卡大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Srilanka",
+            "Dai su quan Viet Nam tai Srilanka",
+            "112"
+          ],
+          "en": [
+            "Embassy of Vietnam in Sri Lanka",
+            "112"
+          ],
+          "zh": [
+            "越南驻斯里兰卡大使馆",
+            "112"
+          ]
+        }
+      },
+      {
+        "code": "113",
+        "name": {
+          "vi": "Lãnh sự quán Việt Nam tại Lebanon",
+          "en": "Consulate of Vietnam in Lebanon",
+          "zh": "越南驻黎巴嫩领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Lãnh sự quán Việt Nam tại Lebanon",
+            "Lanh su quan Viet Nam tai Lebanon",
+            "113"
+          ],
+          "en": [
+            "Consulate of Vietnam in Lebanon",
+            "113"
+          ],
+          "zh": [
+            "越南驻黎巴嫩领事馆",
+            "113"
+          ]
+        }
+      },
+      {
+        "code": "114",
+        "name": {
+          "vi": "Lãnh sự quán Việt Nam tại New York - Hoa Kỳ",
+          "en": "Consulate of Vietnam in New York - United States",
+          "zh": "越南驻纽约 - 美国领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Lãnh sự quán Việt Nam tại New York - Hoa Kỳ",
+            "Lanh su quan Viet Nam tai New York - Hoa Ky",
+            "114"
+          ],
+          "en": [
+            "Consulate of Vietnam in New York - United States",
+            "114"
+          ],
+          "zh": [
+            "越南驻纽约 - 美国领事馆",
+            "114"
+          ]
+        }
+      },
+      {
+        "code": "115",
+        "name": {
+          "vi": "SBQT Cam Ranh",
+          "en": "Cam Ranh International Airport",
+          "zh": "金兰国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Cam Ranh",
+            "115",
+            "Cam Ranh"
+          ],
+          "en": [
+            "Cam Ranh International Airport",
+            "115",
+            "Cam Ranh"
+          ],
+          "zh": [
+            "金兰国际机场",
+            "115",
+            "金兰"
+          ]
+        }
+      },
+      {
+        "code": "116",
+        "name": {
+          "vi": "SBQT Cần Thơ",
+          "en": "Can Tho International Airport",
+          "zh": "芹苴国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Cần Thơ",
+            "SBQT Can Tho",
+            "116",
+            "Cần Thơ",
+            "Can Tho"
+          ],
+          "en": [
+            "Can Tho International Airport",
+            "116",
+            "Can Tho"
+          ],
+          "zh": [
+            "芹苴国际机场",
+            "116",
+            "芹苴"
+          ]
+        }
+      },
+      {
+        "code": "117",
+        "name": {
+          "vi": "SBQT Cát Bi",
+          "en": "Cat Bi International Airport",
+          "zh": "吉碑国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Cát Bi",
+            "SBQT Cat Bi",
+            "117",
+            "Cát Bi",
+            "Cat Bi"
+          ],
+          "en": [
+            "Cat Bi International Airport",
+            "117",
+            "Cat Bi"
+          ],
+          "zh": [
+            "吉碑国际机场",
+            "117",
+            "吉碑"
+          ]
+        }
+      },
+      {
+        "code": "118",
+        "name": {
+          "vi": "SBQT Đà Nẵng",
+          "en": "Da Nang International Airport",
+          "zh": "岘港国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Đà Nẵng",
+            "SBQT Da Nang",
+            "118",
+            "Đà Nẵng",
+            "Da Nang"
+          ],
+          "en": [
+            "Da Nang International Airport",
+            "118",
+            "Da Nang"
+          ],
+          "zh": [
+            "岘港国际机场",
+            "118",
+            "岘港"
+          ]
+        }
+      },
+      {
+        "code": "119",
+        "name": {
+          "vi": "SBQT Liên Khương",
+          "en": "Lien Khuong International Airport",
+          "zh": "莲姜国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Liên Khương",
+            "SBQT Lien Khuong",
+            "119",
+            "Liên Khương",
+            "Lien Khuong"
+          ],
+          "en": [
+            "Lien Khuong International Airport",
+            "119",
+            "Lien Khuong"
+          ],
+          "zh": [
+            "莲姜国际机场",
+            "119",
+            "莲姜"
+          ]
+        }
+      },
+      {
+        "code": "12",
+        "name": {
+          "vi": "Cảng Vũng Rô",
+          "en": "Vung Ro Port",
+          "zh": "永罗港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Vũng Rô",
+            "Cang Vung Ro",
+            "12",
+            "Vũng Rô",
+            "Vung Ro"
+          ],
+          "en": [
+            "Vung Ro Port",
+            "12",
+            "Vung Ro"
+          ],
+          "zh": [
+            "永罗港",
+            "12",
+            "永罗"
+          ]
+        }
+      },
+      {
+        "code": "120",
+        "name": {
+          "vi": "SBQT Nội Bài",
+          "en": "Noi Bai International Airport",
+          "zh": "内排国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Nội Bài",
+            "SBQT Noi Bai",
+            "120",
+            "Nội Bài",
+            "Noi Bai"
+          ],
+          "en": [
+            "Noi Bai International Airport",
+            "120",
+            "Noi Bai"
+          ],
+          "zh": [
+            "内排国际机场",
+            "120",
+            "内排"
+          ]
+        }
+      },
+      {
+        "code": "121",
+        "name": {
+          "vi": "SBQT Phú Bài",
+          "en": "Phu Bai International Airport",
+          "zh": "富牌国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Phú Bài",
+            "SBQT Phu Bai",
+            "121",
+            "Phú Bài",
+            "Phu Bai"
+          ],
+          "en": [
+            "Phu Bai International Airport",
+            "121",
+            "Phu Bai"
+          ],
+          "zh": [
+            "富牌国际机场",
+            "121",
+            "富牌"
+          ]
+        }
+      },
+      {
+        "code": "122",
+        "name": {
+          "vi": "SBQT Phú Quốc",
+          "en": "Phu Quoc International Airport",
+          "zh": "富国国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Phú Quốc",
+            "SBQT Phu Quoc",
+            "122",
+            "Phú Quốc",
+            "Phu Quoc"
+          ],
+          "en": [
+            "Phu Quoc International Airport",
+            "122",
+            "Phu Quoc"
+          ],
+          "zh": [
+            "富国国际机场",
+            "122",
+            "富国"
+          ]
+        }
+      },
+      {
+        "code": "123",
+        "name": {
+          "vi": "SBQT Tân Sơn Nhất",
+          "en": "Tan Son Nhat International Airport",
+          "zh": "新山一国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Tân Sơn Nhất",
+            "SBQT Tan Son Nhat",
+            "123",
+            "Tân Sơn Nhất",
+            "Tan Son Nhat"
+          ],
+          "en": [
+            "Tan Son Nhat International Airport",
+            "123",
+            "Tan Son Nhat"
+          ],
+          "zh": [
+            "新山一国际机场",
+            "123",
+            "新山一"
+          ]
+        }
+      },
+      {
+        "code": "124",
+        "name": {
+          "vi": "SBQT Vân Đồn",
+          "en": "Van Don International Airport",
+          "zh": "云屯国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Vân Đồn",
+            "SBQT Van Don",
+            "124",
+            "Vân Đồn",
+            "Van Don"
+          ],
+          "en": [
+            "Van Don International Airport",
+            "124",
+            "Van Don"
+          ],
+          "zh": [
+            "云屯国际机场",
+            "124",
+            "云屯"
+          ]
+        }
+      },
+      {
+        "code": "125",
+        "name": {
+          "vi": "SBQT Vinh",
+          "en": "Vinh International Airport",
+          "zh": "荣市国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Vinh",
+            "125",
+            "Vinh"
+          ],
+          "en": [
+            "Vinh International Airport",
+            "125",
+            "Vinh"
+          ],
+          "zh": [
+            "荣市国际机场",
+            "125",
+            "荣市"
+          ]
+        }
+      },
+      {
+        "code": "126",
+        "name": {
+          "vi": "SBQT Vũng Tàu",
+          "en": "Vung Tau International Airport",
+          "zh": "头顿国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "SBQT Vũng Tàu",
+            "SBQT Vung Tau",
+            "126",
+            "Vũng Tàu",
+            "Vung Tau"
+          ],
+          "en": [
+            "Vung Tau International Airport",
+            "126",
+            "Vung Tau"
+          ],
+          "zh": [
+            "头顿国际机场",
+            "126",
+            "头顿"
+          ]
+        }
+      },
+      {
+        "code": "127",
+        "name": {
+          "vi": "Sân bay Đồng Hới",
+          "en": "Dong Hoi Airport",
+          "zh": "洞海机场"
+        },
+        "aliases": {
+          "vi": [
+            "Sân bay Đồng Hới",
+            "San bay Dong Hoi",
+            "127",
+            "Đồng Hới",
+            "Dong Hoi"
+          ],
+          "en": [
+            "Dong Hoi Airport",
+            "127"
+          ],
+          "zh": [
+            "洞海机场",
+            "127"
+          ]
+        }
+      },
+      {
+        "code": "128",
+        "name": {
+          "vi": "Sở Ngoại Vụ",
+          "en": "Department of Foreign Affairs",
+          "zh": "外事厅"
+        },
+        "aliases": {
+          "vi": [
+            "Sở Ngoại Vụ",
+            "So Ngoai Vu",
+            "128"
+          ],
+          "en": [
+            "Department of Foreign Affairs",
+            "128"
+          ],
+          "zh": [
+            "外事厅",
+            "128"
+          ]
+        }
+      },
+      {
+        "code": "129",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại B.tambang - Campuchia",
+          "en": "Consulate General of Vietnam in Battambang - Cambodia",
+          "zh": "越南驻马德望 - 柬埔寨总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại B.tambang - Campuchia",
+            "Tong lanh su quan Viet Nam tai B.tambang - Campuchia",
+            "129"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Battambang - Cambodia",
+            "129"
+          ],
+          "zh": [
+            "越南驻马德望 - 柬埔寨总领事馆",
+            "129"
+          ]
+        }
+      },
+      {
+        "code": "13",
+        "name": {
+          "vi": "Cảng Vũng Tàu",
+          "en": "Vung Tau Port",
+          "zh": "头顿港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Vũng Tàu",
+            "Cang Vung Tau",
+            "13",
+            "Vũng Tàu",
+            "Vung Tau"
+          ],
+          "en": [
+            "Vung Tau Port",
+            "13",
+            "Vung Tau"
+          ],
+          "zh": [
+            "头顿港",
+            "13",
+            "头顿"
+          ]
+        }
+      },
+      {
+        "code": "130",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Bombay - Ấn Độ",
+          "en": "Consulate General of Vietnam in Bombay - India",
+          "zh": "越南驻孟买 - 印度总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Bombay - Ấn Độ",
+            "Tong lanh su quan Viet Nam tai Bombay - An Do",
+            "130"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Bombay - India",
+            "130"
+          ],
+          "zh": [
+            "越南驻孟买 - 印度总领事馆",
+            "130"
+          ]
+        }
+      },
+      {
+        "code": "131",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại C.p.xom - Campuchia",
+          "en": "Consulate General of Vietnam in Sihanoukville - Cambodia",
+          "zh": "越南驻西哈努克市 - 柬埔寨总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại C.p.xom - Campuchia",
+            "Tong lanh su quan Viet Nam tai C.p.xom - Campuchia",
+            "131"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Sihanoukville - Cambodia",
+            "131"
+          ],
+          "zh": [
+            "越南驻西哈努克市 - 柬埔寨总领事馆",
+            "131"
+          ]
+        }
+      },
+      {
+        "code": "132",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Côn Minh - Trung Quốc",
+          "en": "Consulate General of Vietnam in Kunming - China",
+          "zh": "越南驻昆明 - 中国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Côn Minh - Trung Quốc",
+            "Tong lanh su quan Viet Nam tai Con Minh - Trung Quoc",
+            "132"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Kunming - China",
+            "132"
+          ],
+          "zh": [
+            "越南驻昆明 - 中国总领事馆",
+            "132"
+          ]
+        }
+      },
+      {
+        "code": "133",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại DUBAI",
+          "en": "Consulate General of Vietnam in DUBAI",
+          "zh": "越南驻迪拜总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại DUBAI",
+            "Tong lanh su quan Viet Nam tai DUBAI",
+            "133"
+          ],
+          "en": [
+            "Consulate General of Vietnam in DUBAI",
+            "133"
+          ],
+          "zh": [
+            "越南驻迪拜总领事馆",
+            "133"
+          ]
+        }
+      },
+      {
+        "code": "134",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Frankfurt - CHLB Đức",
+          "en": "Consulate General of Vietnam in Frankfurt - Germany",
+          "zh": "越南驻法兰克福 - 德国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Frankfurt - CHLB Đức",
+            "Tong lanh su quan Viet Nam tai Frankfurt - CHLB Duc",
+            "134"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Frankfurt - Germany",
+            "134"
+          ],
+          "zh": [
+            "越南驻法兰克福 - 德国总领事馆",
+            "134"
+          ]
+        }
+      },
+      {
+        "code": "135",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Fukuoka-Nhật Bản",
+          "en": "Consulate General of Vietnam in Fukuoka-Japan",
+          "zh": "越南驻福冈-日本总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Fukuoka-Nhật Bản",
+            "Tong lanh su quan Viet Nam tai Fukuoka-Nhat Ban",
+            "135"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Fukuoka-Japan",
+            "135"
+          ],
+          "zh": [
+            "越南驻福冈-日本总领事馆",
+            "135"
+          ]
+        }
+      },
+      {
+        "code": "136",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Geneve-Thuỵ Sĩ",
+          "en": "Consulate General of Vietnam in Geneva-Switzerland",
+          "zh": "越南驻日内瓦-瑞士总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Geneve-Thuỵ Sĩ",
+            "Tong lanh su quan Viet Nam tai Geneve-Thuy Si",
+            "136"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Geneva-Switzerland",
+            "136"
+          ],
+          "zh": [
+            "越南驻日内瓦-瑞士总领事馆",
+            "136"
+          ]
+        }
+      },
+      {
+        "code": "137",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Hồng Kông",
+          "en": "Consulate General of Vietnam in Hong Kong",
+          "zh": "越南驻香港总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Hồng Kông",
+            "Tong lanh su quan Viet Nam tai Hong Kong",
+            "137"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Hong Kong",
+            "137"
+          ],
+          "zh": [
+            "越南驻香港总领事馆",
+            "137"
+          ]
+        }
+      },
+      {
+        "code": "138",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Houston - Hoa Kỳ",
+          "en": "Consulate General of Vietnam in Houston - United States",
+          "zh": "越南驻休斯敦 - 美国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Houston - Hoa Kỳ",
+            "Tong lanh su quan Viet Nam tai Houston - Hoa Ky",
+            "138"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Houston - United States",
+            "138"
+          ],
+          "zh": [
+            "越南驻休斯敦 - 美国总领事馆",
+            "138"
+          ]
+        }
+      },
+      {
+        "code": "139",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Khon Kaen - Thái Lan",
+          "en": "Consulate General of Vietnam in Khon Kaen - Thailand",
+          "zh": "越南驻孔敬 - 泰国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Khon Kaen - Thái Lan",
+            "Tong lanh su quan Viet Nam tai Khon Kaen - Thai Lan",
+            "139"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Khon Kaen - Thailand",
+            "139"
+          ],
+          "zh": [
+            "越南驻孔敬 - 泰国总领事馆",
+            "139"
+          ]
+        }
+      },
+      {
+        "code": "14",
+        "name": {
+          "vi": "Cảng Xuân Hải",
+          "en": "Xuan Hai Port",
+          "zh": "春海港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Xuân Hải",
+            "Cang Xuan Hai",
+            "14",
+            "Xuân Hải",
+            "Xuan Hai"
+          ],
+          "en": [
+            "Xuan Hai Port",
+            "14",
+            "Xuan Hai"
+          ],
+          "zh": [
+            "春海港",
+            "14",
+            "春海"
+          ]
+        }
+      },
+      {
+        "code": "140",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Luông Pha Băng - Lào",
+          "en": "Consulate General of Vietnam in Luang Prabang - Laos",
+          "zh": "越南驻琅勃拉邦 - 老挝总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Luông Pha Băng - Lào",
+            "Tong lanh su quan Viet Nam tai Luong Pha Bang - Lao",
+            "140"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Luang Prabang - Laos",
+            "140"
+          ],
+          "zh": [
+            "越南驻琅勃拉邦 - 老挝总领事馆",
+            "140"
+          ]
+        }
+      },
+      {
+        "code": "141",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Nam Ninh - Trung Quốc",
+          "en": "Consulate General of Vietnam in Nanning - China",
+          "zh": "越南驻南宁 - 中国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Nam Ninh - Trung Quốc",
+            "Tong lanh su quan Viet Nam tai Nam Ninh - Trung Quoc",
+            "141"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Nanning - China",
+            "141"
+          ],
+          "zh": [
+            "越南驻南宁 - 中国总领事馆",
+            "141"
+          ]
+        }
+      },
+      {
+        "code": "142",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Osaka-Nhật Bản",
+          "en": "Consulate General of Vietnam in Osaka-Japan",
+          "zh": "越南驻大阪-日本总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Osaka-Nhật Bản",
+            "Tong lanh su quan Viet Nam tai Osaka-Nhat Ban",
+            "142"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Osaka-Japan",
+            "142"
+          ],
+          "zh": [
+            "越南驻大阪-日本总领事馆",
+            "142"
+          ]
+        }
+      },
+      {
+        "code": "143",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Pắc Xế - Lào",
+          "en": "Consulate General of Vietnam in Pakse - Laos",
+          "zh": "越南驻巴色 - 老挝总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Pắc Xế - Lào",
+            "Tong lanh su quan Viet Nam tai Pac Xe - Lao",
+            "143"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Pakse - Laos",
+            "143"
+          ],
+          "zh": [
+            "越南驻巴色 - 老挝总领事馆",
+            "143"
+          ]
+        }
+      },
+      {
+        "code": "144",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Perth - Australia",
+          "en": "Consulate General of Vietnam in Perth - Australia",
+          "zh": "越南驻珀斯 - 澳大利亚总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Perth - Australia",
+            "Tong lanh su quan Viet Nam tai Perth - Australia",
+            "144"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Perth - Australia",
+            "144"
+          ],
+          "zh": [
+            "越南驻珀斯 - 澳大利亚总领事馆",
+            "144"
+          ]
+        }
+      },
+      {
+        "code": "145",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Quảng Châu - Trung Quốc",
+          "en": "Consulate General of Vietnam in Guangzhou - China",
+          "zh": "越南驻广州 - 中国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Quảng Châu - Trung Quốc",
+            "Tong lanh su quan Viet Nam tai Quang Chau - Trung Quoc",
+            "145"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Guangzhou - China",
+            "145"
+          ],
+          "zh": [
+            "越南驻广州 - 中国总领事馆",
+            "145"
+          ]
+        }
+      },
+      {
+        "code": "146",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại San Francisco - Hoa Kỳ",
+          "en": "Consulate General of Vietnam in San Francisco - United States",
+          "zh": "越南驻旧金山 - 美国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại San Francisco - Hoa Kỳ",
+            "Tong lanh su quan Viet Nam tai San Francisco - Hoa Ky",
+            "146"
+          ],
+          "en": [
+            "Consulate General of Vietnam in San Francisco - United States",
+            "146"
+          ],
+          "zh": [
+            "越南驻旧金山 - 美国总领事馆",
+            "146"
+          ]
+        }
+      },
+      {
+        "code": "147",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Savanakhet - Lào",
+          "en": "Consulate General of Vietnam in Savannakhet - Laos",
+          "zh": "越南驻沙湾拿吉 - 老挝总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Savanakhet - Lào",
+            "Tong lanh su quan Viet Nam tai Savanakhet - Lao",
+            "147"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Savannakhet - Laos",
+            "147"
+          ],
+          "zh": [
+            "越南驻沙湾拿吉 - 老挝总领事馆",
+            "147"
+          ]
+        }
+      },
+      {
+        "code": "148",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Sihanouk Ville - Campuchia",
+          "en": "Consulate General of Vietnam in Sihanouk Ville - Cambodia",
+          "zh": "越南驻西哈努克市 - 柬埔寨总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Sihanouk Ville - Campuchia",
+            "Tong lanh su quan Viet Nam tai Sihanouk Ville - Campuchia",
+            "148"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Sihanouk Ville - Cambodia",
+            "148"
+          ],
+          "zh": [
+            "越南驻西哈努克市 - 柬埔寨总领事馆",
+            "148"
+          ]
+        }
+      },
+      {
+        "code": "149",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Sydney - Australia",
+          "en": "Consulate General of Vietnam in Sydney - Australia",
+          "zh": "越南驻悉尼 - 澳大利亚总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Sydney - Australia",
+            "Tong lanh su quan Viet Nam tai Sydney - Australia",
+            "149"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Sydney - Australia",
+            "149"
+          ],
+          "zh": [
+            "越南驻悉尼 - 澳大利亚总领事馆",
+            "149"
+          ]
+        }
+      },
+      {
+        "code": "15",
+        "name": {
+          "vi": "Cảng đường sông Vĩnh Xương An Giang",
+          "en": "Vinh Xuong An Giang River Port",
+          "zh": "永昌 安江河港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng đường sông Vĩnh Xương An Giang",
+            "Cang duong song Vinh Xuong An Giang",
+            "15",
+            "đường sông Vĩnh Xương An Giang",
+            "duong song Vinh Xuong An Giang"
+          ],
+          "en": [
+            "Vinh Xuong An Giang River Port",
+            "15",
+            "Vinh Xuong An Giang River"
+          ],
+          "zh": [
+            "永昌 安江河港",
+            "15",
+            "永昌 安江河"
+          ]
+        }
+      },
+      {
+        "code": "150",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại CHLB Nga (Vladivostok)",
+          "en": "Consulate General of Vietnam in Russia (Vladivostok)",
+          "zh": "越南驻俄罗斯 (海参崴)总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại CHLB Nga (Vladivostok)",
+            "Tong lanh su quan Viet Nam tai CHLB Nga (Vladivostok)",
+            "150"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Russia (Vladivostok)",
+            "150"
+          ],
+          "zh": [
+            "越南驻俄罗斯 (海参崴)总领事馆",
+            "150"
+          ]
+        }
+      },
+      {
+        "code": "151",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Thượng Hải - Trung Quốc",
+          "en": "Consulate General of Vietnam in Shanghai - China",
+          "zh": "越南驻上海 - 中国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Thượng Hải - Trung Quốc",
+            "Tong lanh su quan Viet Nam tai Thuong Hai - Trung Quoc",
+            "151"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Shanghai - China",
+            "151"
+          ],
+          "zh": [
+            "越南驻上海 - 中国总领事馆",
+            "151"
+          ]
+        }
+      },
+      {
+        "code": "152",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Vancouver - Canada",
+          "en": "Consulate General of Vietnam in Vancouver - Canada",
+          "zh": "越南驻温哥华 - 加拿大总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Vancouver - Canada",
+            "Tong lanh su quan Viet Nam tai Vancouver - Canada",
+            "152"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Vancouver - Canada",
+            "152"
+          ],
+          "zh": [
+            "越南驻温哥华 - 加拿大总领事馆",
+            "152"
+          ]
+        }
+      },
+      {
+        "code": "153",
+        "name": {
+          "vi": "Văn phòng Kinh tế-Văn hoá Việt Nam tại Đài Bắc",
+          "en": "Vietnam Economic and Cultural Office in Taipei",
+          "zh": "驻台北越南经济文化办事处"
+        },
+        "aliases": {
+          "vi": [
+            "Văn phòng Kinh tế-Văn hoá Việt Nam tại Đài Bắc",
+            "Van phong Kinh te-Van hoa Viet Nam tai Dai Bac",
+            "153"
+          ],
+          "en": [
+            "Vietnam Economic and Cultural Office in Taipei",
+            "153"
+          ],
+          "zh": [
+            "驻台北越南经济文化办事处",
+            "153"
+          ]
+        }
+      },
+      {
+        "code": "154",
+        "name": {
+          "vi": "XNC An Giang",
+          "en": "Immigration Office of An Giang",
+          "zh": "安江出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC An Giang",
+            "154"
+          ],
+          "en": [
+            "Immigration Office of An Giang",
+            "154"
+          ],
+          "zh": [
+            "安江出入境管理处",
+            "154"
+          ]
+        }
+      },
+      {
+        "code": "155",
+        "name": {
+          "vi": "XNC Bà Rịa Vũng Tàu",
+          "en": "Immigration Office of Ba Ria Vung Tau",
+          "zh": "巴地头顿出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bà Rịa Vũng Tàu",
+            "XNC Ba Ria Vung Tau",
+            "155"
+          ],
+          "en": [
+            "Immigration Office of Ba Ria Vung Tau",
+            "155"
+          ],
+          "zh": [
+            "巴地头顿出入境管理处",
+            "155"
+          ]
+        }
+      },
+      {
+        "code": "156",
+        "name": {
+          "vi": "XNC Bắc Giang",
+          "en": "Immigration Office of Bac Giang",
+          "zh": "北江出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bắc Giang",
+            "XNC Bac Giang",
+            "156"
+          ],
+          "en": [
+            "Immigration Office of Bac Giang",
+            "156"
+          ],
+          "zh": [
+            "北江出入境管理处",
+            "156"
+          ]
+        }
+      },
+      {
+        "code": "157",
+        "name": {
+          "vi": "XNC Bắc Kạn",
+          "en": "Immigration Office of Bac Kan",
+          "zh": "北件出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bắc Kạn",
+            "XNC Bac Kan",
+            "157"
+          ],
+          "en": [
+            "Immigration Office of Bac Kan",
+            "157"
+          ],
+          "zh": [
+            "北件出入境管理处",
+            "157"
+          ]
+        }
+      },
+      {
+        "code": "158",
+        "name": {
+          "vi": "XNC Bạc Liêu",
+          "en": "Immigration Office of Bac Lieu",
+          "zh": "薄寮出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bạc Liêu",
+            "XNC Bac Lieu",
+            "158"
+          ],
+          "en": [
+            "Immigration Office of Bac Lieu",
+            "158"
+          ],
+          "zh": [
+            "薄寮出入境管理处",
+            "158"
+          ]
+        }
+      },
+      {
+        "code": "159",
+        "name": {
+          "vi": "XNC Bắc Ninh",
+          "en": "Immigration Office of Bac Ninh",
+          "zh": "北宁出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bắc Ninh",
+            "XNC Bac Ninh",
+            "159"
+          ],
+          "en": [
+            "Immigration Office of Bac Ninh",
+            "159"
+          ],
+          "zh": [
+            "北宁出入境管理处",
+            "159"
+          ]
+        }
+      },
+      {
+        "code": "16",
+        "name": {
+          "vi": "Cảng hàng không Phù Cát",
+          "en": "Phu Cat Airport",
+          "zh": "符吉机场"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng hàng không Phù Cát",
+            "Cang hang khong Phu Cat",
+            "16",
+            "hàng không Phù Cát",
+            "hang khong Phu Cat"
+          ],
+          "en": [
+            "Phu Cat Airport",
+            "16"
+          ],
+          "zh": [
+            "符吉机场",
+            "16"
+          ]
+        }
+      },
+      {
+        "code": "160",
+        "name": {
+          "vi": "XNC Bến Tre",
+          "en": "Immigration Office of Ben Tre",
+          "zh": "槟椥出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bến Tre",
+            "XNC Ben Tre",
+            "160"
+          ],
+          "en": [
+            "Immigration Office of Ben Tre",
+            "160"
+          ],
+          "zh": [
+            "槟椥出入境管理处",
+            "160"
+          ]
+        }
+      },
+      {
+        "code": "161",
+        "name": {
+          "vi": "XNC Bình Định",
+          "en": "Immigration Office of Binh Dinh",
+          "zh": "平定出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bình Định",
+            "XNC Binh Dinh",
+            "161"
+          ],
+          "en": [
+            "Immigration Office of Binh Dinh",
+            "161"
+          ],
+          "zh": [
+            "平定出入境管理处",
+            "161"
+          ]
+        }
+      },
+      {
+        "code": "162",
+        "name": {
+          "vi": "XNC Bình Dương",
+          "en": "Immigration Office of Binh Duong",
+          "zh": "平阳出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bình Dương",
+            "XNC Binh Duong",
+            "162"
+          ],
+          "en": [
+            "Immigration Office of Binh Duong",
+            "162"
+          ],
+          "zh": [
+            "平阳出入境管理处",
+            "162"
+          ]
+        }
+      },
+      {
+        "code": "163",
+        "name": {
+          "vi": "XNC Bình Phước",
+          "en": "Immigration Office of Binh Phuoc",
+          "zh": "平福出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bình Phước",
+            "XNC Binh Phuoc",
+            "163"
+          ],
+          "en": [
+            "Immigration Office of Binh Phuoc",
+            "163"
+          ],
+          "zh": [
+            "平福出入境管理处",
+            "163"
+          ]
+        }
+      },
+      {
+        "code": "164",
+        "name": {
+          "vi": "XNC Bình Thuận",
+          "en": "Immigration Office of Binh Thuan",
+          "zh": "平顺出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Bình Thuận",
+            "XNC Binh Thuan",
+            "164"
+          ],
+          "en": [
+            "Immigration Office of Binh Thuan",
+            "164"
+          ],
+          "zh": [
+            "平顺出入境管理处",
+            "164"
+          ]
+        }
+      },
+      {
+        "code": "165",
+        "name": {
+          "vi": "XNC Cà Mau",
+          "en": "Immigration Office of Ca Mau",
+          "zh": "金瓯出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Cà Mau",
+            "XNC Ca Mau",
+            "165"
+          ],
+          "en": [
+            "Immigration Office of Ca Mau",
+            "165"
+          ],
+          "zh": [
+            "金瓯出入境管理处",
+            "165"
+          ]
+        }
+      },
+      {
+        "code": "166",
+        "name": {
+          "vi": "XNC Cần Thơ",
+          "en": "Immigration Office of Can Tho",
+          "zh": "芹苴出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Cần Thơ",
+            "XNC Can Tho",
+            "166"
+          ],
+          "en": [
+            "Immigration Office of Can Tho",
+            "166"
+          ],
+          "zh": [
+            "芹苴出入境管理处",
+            "166"
+          ]
+        }
+      },
+      {
+        "code": "167",
+        "name": {
+          "vi": "XNC Cao Bằng",
+          "en": "Immigration Office of Cao Bang",
+          "zh": "高平出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Cao Bằng",
+            "XNC Cao Bang",
+            "167"
+          ],
+          "en": [
+            "Immigration Office of Cao Bang",
+            "167"
+          ],
+          "zh": [
+            "高平出入境管理处",
+            "167"
+          ]
+        }
+      },
+      {
+        "code": "168",
+        "name": {
+          "vi": "XNC Đà Nẵng",
+          "en": "Immigration Office of Da Nang",
+          "zh": "岘港出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Đà Nẵng",
+            "XNC Da Nang",
+            "168"
+          ],
+          "en": [
+            "Immigration Office of Da Nang",
+            "168"
+          ],
+          "zh": [
+            "岘港出入境管理处",
+            "168"
+          ]
+        }
+      },
+      {
+        "code": "169",
+        "name": {
+          "vi": "XNC Đắk Lắk",
+          "en": "Immigration Office of Dak Lak",
+          "zh": "多乐出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Đắk Lắk",
+            "XNC Dak Lak",
+            "169"
+          ],
+          "en": [
+            "Immigration Office of Dak Lak",
+            "169"
+          ],
+          "zh": [
+            "多乐出入境管理处",
+            "169"
+          ]
+        }
+      },
+      {
+        "code": "17",
+        "name": {
+          "vi": "Cửa khẩu Bờ Y",
+          "en": "Bo Y Border Gate",
+          "zh": "波伊口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Bờ Y",
+            "Cua khau Bo Y",
+            "17",
+            "Bờ Y",
+            "Bo Y"
+          ],
+          "en": [
+            "Bo Y Border Gate",
+            "17",
+            "Bo Y"
+          ],
+          "zh": [
+            "波伊口岸",
+            "17",
+            "波伊"
+          ]
+        }
+      },
+      {
+        "code": "170",
+        "name": {
+          "vi": "XNC Đắk Nông",
+          "en": "Immigration Office of Dak Nong",
+          "zh": "得农出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Đắk Nông",
+            "XNC Dak Nong",
+            "170"
+          ],
+          "en": [
+            "Immigration Office of Dak Nong",
+            "170"
+          ],
+          "zh": [
+            "得农出入境管理处",
+            "170"
+          ]
+        }
+      },
+      {
+        "code": "171",
+        "name": {
+          "vi": "XNC Điện Biên",
+          "en": "Immigration Office of Dien Bien",
+          "zh": "奠边出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Điện Biên",
+            "XNC Dien Bien",
+            "171"
+          ],
+          "en": [
+            "Immigration Office of Dien Bien",
+            "171"
+          ],
+          "zh": [
+            "奠边出入境管理处",
+            "171"
+          ]
+        }
+      },
+      {
+        "code": "172",
+        "name": {
+          "vi": "XNC Đồng Nai",
+          "en": "Immigration Office of Dong Nai",
+          "zh": "同奈出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Đồng Nai",
+            "XNC Dong Nai",
+            "172"
+          ],
+          "en": [
+            "Immigration Office of Dong Nai",
+            "172"
+          ],
+          "zh": [
+            "同奈出入境管理处",
+            "172"
+          ]
+        }
+      },
+      {
+        "code": "173",
+        "name": {
+          "vi": "XNC Đồng Tháp",
+          "en": "Immigration Office of Dong Thap",
+          "zh": "同塔出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Đồng Tháp",
+            "XNC Dong Thap",
+            "173"
+          ],
+          "en": [
+            "Immigration Office of Dong Thap",
+            "173"
+          ],
+          "zh": [
+            "同塔出入境管理处",
+            "173"
+          ]
+        }
+      },
+      {
+        "code": "174",
+        "name": {
+          "vi": "XNC Gia Lai",
+          "en": "Immigration Office of Gia Lai",
+          "zh": "嘉莱出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Gia Lai",
+            "174"
+          ],
+          "en": [
+            "Immigration Office of Gia Lai",
+            "174"
+          ],
+          "zh": [
+            "嘉莱出入境管理处",
+            "174"
+          ]
+        }
+      },
+      {
+        "code": "175",
+        "name": {
+          "vi": "XNC Hà Giang",
+          "en": "Immigration Office of Ha Giang",
+          "zh": "河江出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hà Giang",
+            "XNC Ha Giang",
+            "175"
+          ],
+          "en": [
+            "Immigration Office of Ha Giang",
+            "175"
+          ],
+          "zh": [
+            "河江出入境管理处",
+            "175"
+          ]
+        }
+      },
+      {
+        "code": "176",
+        "name": {
+          "vi": "XNC Hà Nam",
+          "en": "Immigration Office of Ha Nam",
+          "zh": "河南出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hà Nam",
+            "XNC Ha Nam",
+            "176"
+          ],
+          "en": [
+            "Immigration Office of Ha Nam",
+            "176"
+          ],
+          "zh": [
+            "河南出入境管理处",
+            "176"
+          ]
+        }
+      },
+      {
+        "code": "177",
+        "name": {
+          "vi": "XNC Hà Nội",
+          "en": "Immigration Office of Ha Noi",
+          "zh": "河内出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hà Nội",
+            "XNC Ha Noi",
+            "177"
+          ],
+          "en": [
+            "Immigration Office of Ha Noi",
+            "177"
+          ],
+          "zh": [
+            "河内出入境管理处",
+            "177"
+          ]
+        }
+      },
+      {
+        "code": "178",
+        "name": {
+          "vi": "XNC Hà Tây",
+          "en": "Immigration Office of Ha Tay",
+          "zh": "河西出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hà Tây",
+            "XNC Ha Tay",
+            "178"
+          ],
+          "en": [
+            "Immigration Office of Ha Tay",
+            "178"
+          ],
+          "zh": [
+            "河西出入境管理处",
+            "178"
+          ]
+        }
+      },
+      {
+        "code": "179",
+        "name": {
+          "vi": "XNC Hà Tĩnh",
+          "en": "Immigration Office of Ha Tinh",
+          "zh": "河静出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hà Tĩnh",
+            "XNC Ha Tinh",
+            "179"
+          ],
+          "en": [
+            "Immigration Office of Ha Tinh",
+            "179"
+          ],
+          "zh": [
+            "河静出入境管理处",
+            "179"
+          ]
+        }
+      },
+      {
+        "code": "18",
+        "name": {
+          "vi": "Cửa khẩu Cầu Treo",
+          "en": "Cau Treo Border Gate",
+          "zh": "吊桥口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Cầu Treo",
+            "Cua khau Cau Treo",
+            "18",
+            "Cầu Treo",
+            "Cau Treo"
+          ],
+          "en": [
+            "Cau Treo Border Gate",
+            "18",
+            "Cau Treo"
+          ],
+          "zh": [
+            "吊桥口岸",
+            "18",
+            "吊桥"
+          ]
+        }
+      },
+      {
+        "code": "180",
+        "name": {
+          "vi": "XNC Hải Dương",
+          "en": "Immigration Office of Hai Duong",
+          "zh": "海阳出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hải Dương",
+            "XNC Hai Duong",
+            "180"
+          ],
+          "en": [
+            "Immigration Office of Hai Duong",
+            "180"
+          ],
+          "zh": [
+            "海阳出入境管理处",
+            "180"
+          ]
+        }
+      },
+      {
+        "code": "181",
+        "name": {
+          "vi": "XNC Hải Phòng",
+          "en": "Immigration Office of Hai Phong",
+          "zh": "海防出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hải Phòng",
+            "XNC Hai Phong",
+            "181"
+          ],
+          "en": [
+            "Immigration Office of Hai Phong",
+            "181"
+          ],
+          "zh": [
+            "海防出入境管理处",
+            "181"
+          ]
+        }
+      },
+      {
+        "code": "182",
+        "name": {
+          "vi": "XNC Hậu Giang",
+          "en": "Immigration Office of Hau Giang",
+          "zh": "后江出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hậu Giang",
+            "XNC Hau Giang",
+            "182"
+          ],
+          "en": [
+            "Immigration Office of Hau Giang",
+            "182"
+          ],
+          "zh": [
+            "后江出入境管理处",
+            "182"
+          ]
+        }
+      },
+      {
+        "code": "183",
+        "name": {
+          "vi": "XNC Hoà Bình",
+          "en": "Immigration Office of Hoa Binh",
+          "zh": "和平出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hoà Bình",
+            "XNC Hoa Binh",
+            "183"
+          ],
+          "en": [
+            "Immigration Office of Hoa Binh",
+            "183"
+          ],
+          "zh": [
+            "和平出入境管理处",
+            "183"
+          ]
+        }
+      },
+      {
+        "code": "184",
+        "name": {
+          "vi": "XNC Hưng Yên",
+          "en": "Immigration Office of Hung Yen",
+          "zh": "兴安出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Hưng Yên",
+            "XNC Hung Yen",
+            "184"
+          ],
+          "en": [
+            "Immigration Office of Hung Yen",
+            "184"
+          ],
+          "zh": [
+            "兴安出入境管理处",
+            "184"
+          ]
+        }
+      },
+      {
+        "code": "185",
+        "name": {
+          "vi": "XNC Khánh Hoà",
+          "en": "Immigration Office of Khanh Hoa",
+          "zh": "庆和出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Khánh Hoà",
+            "XNC Khanh Hoa",
+            "185"
+          ],
+          "en": [
+            "Immigration Office of Khanh Hoa",
+            "185"
+          ],
+          "zh": [
+            "庆和出入境管理处",
+            "185"
+          ]
+        }
+      },
+      {
+        "code": "186",
+        "name": {
+          "vi": "XNC Kiên Giang",
+          "en": "Immigration Office of Kien Giang",
+          "zh": "坚江出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Kiên Giang",
+            "XNC Kien Giang",
+            "186"
+          ],
+          "en": [
+            "Immigration Office of Kien Giang",
+            "186"
+          ],
+          "zh": [
+            "坚江出入境管理处",
+            "186"
+          ]
+        }
+      },
+      {
+        "code": "187",
+        "name": {
+          "vi": "XNC Kon Tum",
+          "en": "Immigration Office of Kon Tum",
+          "zh": "昆嵩出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Kon Tum",
+            "187"
+          ],
+          "en": [
+            "Immigration Office of Kon Tum",
+            "187"
+          ],
+          "zh": [
+            "昆嵩出入境管理处",
+            "187"
+          ]
+        }
+      },
+      {
+        "code": "188",
+        "name": {
+          "vi": "XNC Lai Châu",
+          "en": "Immigration Office of Lai Chau",
+          "zh": "莱州出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Lai Châu",
+            "XNC Lai Chau",
+            "188"
+          ],
+          "en": [
+            "Immigration Office of Lai Chau",
+            "188"
+          ],
+          "zh": [
+            "莱州出入境管理处",
+            "188"
+          ]
+        }
+      },
+      {
+        "code": "189",
+        "name": {
+          "vi": "XNC Lâm Đồng",
+          "en": "Immigration Office of Lam Dong",
+          "zh": "林同出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Lâm Đồng",
+            "XNC Lam Dong",
+            "189"
+          ],
+          "en": [
+            "Immigration Office of Lam Dong",
+            "189"
+          ],
+          "zh": [
+            "林同出入境管理处",
+            "189"
+          ]
+        }
+      },
+      {
+        "code": "19",
+        "name": {
+          "vi": "Cửa khẩu Cha Lo",
+          "en": "Cha Lo Border Gate",
+          "zh": "查罗口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Cha Lo",
+            "Cua khau Cha Lo",
+            "19",
+            "Cha Lo"
+          ],
+          "en": [
+            "Cha Lo Border Gate",
+            "19",
+            "Cha Lo"
+          ],
+          "zh": [
+            "查罗口岸",
+            "19",
+            "查罗"
+          ]
+        }
+      },
+      {
+        "code": "190",
+        "name": {
+          "vi": "XNC Lạng Sơn",
+          "en": "Immigration Office of Lang Son",
+          "zh": "谅山出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Lạng Sơn",
+            "XNC Lang Son",
+            "190"
+          ],
+          "en": [
+            "Immigration Office of Lang Son",
+            "190"
+          ],
+          "zh": [
+            "谅山出入境管理处",
+            "190"
+          ]
+        }
+      },
+      {
+        "code": "191",
+        "name": {
+          "vi": "XNC Lào Cai",
+          "en": "Immigration Office of Lao Cai",
+          "zh": "老街出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Lào Cai",
+            "XNC Lao Cai",
+            "191"
+          ],
+          "en": [
+            "Immigration Office of Lao Cai",
+            "191"
+          ],
+          "zh": [
+            "老街出入境管理处",
+            "191"
+          ]
+        }
+      },
+      {
+        "code": "192",
+        "name": {
+          "vi": "XNC Long An",
+          "en": "Immigration Office of Long An",
+          "zh": "隆安出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Long An",
+            "192"
+          ],
+          "en": [
+            "Immigration Office of Long An",
+            "192"
+          ],
+          "zh": [
+            "隆安出入境管理处",
+            "192"
+          ]
+        }
+      },
+      {
+        "code": "193",
+        "name": {
+          "vi": "XNC Nam Định",
+          "en": "Immigration Office of Nam Dinh",
+          "zh": "南定出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Nam Định",
+            "XNC Nam Dinh",
+            "193"
+          ],
+          "en": [
+            "Immigration Office of Nam Dinh",
+            "193"
+          ],
+          "zh": [
+            "南定出入境管理处",
+            "193"
+          ]
+        }
+      },
+      {
+        "code": "194",
+        "name": {
+          "vi": "XNC Nghệ An",
+          "en": "Immigration Office of Nghe An",
+          "zh": "乂安出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Nghệ An",
+            "XNC Nghe An",
+            "194"
+          ],
+          "en": [
+            "Immigration Office of Nghe An",
+            "194"
+          ],
+          "zh": [
+            "乂安出入境管理处",
+            "194"
+          ]
+        }
+      },
+      {
+        "code": "195",
+        "name": {
+          "vi": "XNC Ninh Bình",
+          "en": "Immigration Office of Ninh Binh",
+          "zh": "宁平出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Ninh Bình",
+            "XNC Ninh Binh",
+            "195"
+          ],
+          "en": [
+            "Immigration Office of Ninh Binh",
+            "195"
+          ],
+          "zh": [
+            "宁平出入境管理处",
+            "195"
+          ]
+        }
+      },
+      {
+        "code": "196",
+        "name": {
+          "vi": "XNC Ninh Thuận",
+          "en": "Immigration Office of Ninh Thuan",
+          "zh": "宁顺出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Ninh Thuận",
+            "XNC Ninh Thuan",
+            "196"
+          ],
+          "en": [
+            "Immigration Office of Ninh Thuan",
+            "196"
+          ],
+          "zh": [
+            "宁顺出入境管理处",
+            "196"
+          ]
+        }
+      },
+      {
+        "code": "197",
+        "name": {
+          "vi": "XNC Phú Thọ",
+          "en": "Immigration Office of Phu Tho",
+          "zh": "富寿出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Phú Thọ",
+            "XNC Phu Tho",
+            "197"
+          ],
+          "en": [
+            "Immigration Office of Phu Tho",
+            "197"
+          ],
+          "zh": [
+            "富寿出入境管理处",
+            "197"
+          ]
+        }
+      },
+      {
+        "code": "198",
+        "name": {
+          "vi": "XNC Phú Yên",
+          "en": "Immigration Office of Phu Yen",
+          "zh": "富安出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Phú Yên",
+            "XNC Phu Yen",
+            "198"
+          ],
+          "en": [
+            "Immigration Office of Phu Yen",
+            "198"
+          ],
+          "zh": [
+            "富安出入境管理处",
+            "198"
+          ]
+        }
+      },
+      {
+        "code": "199",
+        "name": {
+          "vi": "XNC Quảng Bình",
+          "en": "Immigration Office of Quang Binh",
+          "zh": "广平出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Quảng Bình",
+            "XNC Quang Binh",
+            "199"
+          ],
+          "en": [
+            "Immigration Office of Quang Binh",
+            "199"
+          ],
+          "zh": [
+            "广平出入境管理处",
+            "199"
+          ]
+        }
+      },
+      {
+        "code": "2",
+        "name": {
+          "vi": "Cảng Phước Thái",
+          "en": "Phuoc Thai Port",
+          "zh": "福泰港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Phước Thái",
+            "Cang Phuoc Thai",
+            "2",
+            "Phước Thái",
+            "Phuoc Thai"
+          ],
+          "en": [
+            "Phuoc Thai Port",
+            "2",
+            "Phuoc Thai"
+          ],
+          "zh": [
+            "福泰港",
+            "2",
+            "福泰"
+          ]
+        }
+      },
+      {
+        "code": "20",
+        "name": {
+          "vi": "Cửa khẩu Đồng Đăng",
+          "en": "Dong Dang Border Gate",
+          "zh": "同登口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Đồng Đăng",
+            "Cua khau Dong Dang",
+            "20",
+            "Đồng Đăng",
+            "Dong Dang"
+          ],
+          "en": [
+            "Dong Dang Border Gate",
+            "20",
+            "Dong Dang"
+          ],
+          "zh": [
+            "同登口岸",
+            "20",
+            "同登"
+          ]
+        }
+      },
+      {
+        "code": "200",
+        "name": {
+          "vi": "XNC Quảng Nam",
+          "en": "Immigration Office of Quang Nam",
+          "zh": "广南出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Quảng Nam",
+            "XNC Quang Nam",
+            "200"
+          ],
+          "en": [
+            "Immigration Office of Quang Nam",
+            "200"
+          ],
+          "zh": [
+            "广南出入境管理处",
+            "200"
+          ]
+        }
+      },
+      {
+        "code": "201",
+        "name": {
+          "vi": "XNC Quảng Ngãi",
+          "en": "Immigration Office of Quang Ngai",
+          "zh": "广义出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Quảng Ngãi",
+            "XNC Quang Ngai",
+            "201"
+          ],
+          "en": [
+            "Immigration Office of Quang Ngai",
+            "201"
+          ],
+          "zh": [
+            "广义出入境管理处",
+            "201"
+          ]
+        }
+      },
+      {
+        "code": "202",
+        "name": {
+          "vi": "XNC Quảng Ninh",
+          "en": "Immigration Office of Quang Ninh",
+          "zh": "广宁出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Quảng Ninh",
+            "XNC Quang Ninh",
+            "202"
+          ],
+          "en": [
+            "Immigration Office of Quang Ninh",
+            "202"
+          ],
+          "zh": [
+            "广宁出入境管理处",
+            "202"
+          ]
+        }
+      },
+      {
+        "code": "203",
+        "name": {
+          "vi": "XNC Quảng Trị",
+          "en": "Immigration Office of Quang Tri",
+          "zh": "广治出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Quảng Trị",
+            "XNC Quang Tri",
+            "203"
+          ],
+          "en": [
+            "Immigration Office of Quang Tri",
+            "203"
+          ],
+          "zh": [
+            "广治出入境管理处",
+            "203"
+          ]
+        }
+      },
+      {
+        "code": "204",
+        "name": {
+          "vi": "XNC Sóc Trăng",
+          "en": "Immigration Office of Soc Trang",
+          "zh": "朔庄出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Sóc Trăng",
+            "XNC Soc Trang",
+            "204"
+          ],
+          "en": [
+            "Immigration Office of Soc Trang",
+            "204"
+          ],
+          "zh": [
+            "朔庄出入境管理处",
+            "204"
+          ]
+        }
+      },
+      {
+        "code": "205",
+        "name": {
+          "vi": "XNC Sơn La",
+          "en": "Immigration Office of Son La",
+          "zh": "山罗出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Sơn La",
+            "XNC Son La",
+            "205"
+          ],
+          "en": [
+            "Immigration Office of Son La",
+            "205"
+          ],
+          "zh": [
+            "山罗出入境管理处",
+            "205"
+          ]
+        }
+      },
+      {
+        "code": "206",
+        "name": {
+          "vi": "XNC Tây Ninh",
+          "en": "Immigration Office of Tay Ninh",
+          "zh": "西宁出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Tây Ninh",
+            "XNC Tay Ninh",
+            "206"
+          ],
+          "en": [
+            "Immigration Office of Tay Ninh",
+            "206"
+          ],
+          "zh": [
+            "西宁出入境管理处",
+            "206"
+          ]
+        }
+      },
+      {
+        "code": "207",
+        "name": {
+          "vi": "XNC Thái Bình",
+          "en": "Immigration Office of Thai Binh",
+          "zh": "太平出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Thái Bình",
+            "XNC Thai Binh",
+            "207"
+          ],
+          "en": [
+            "Immigration Office of Thai Binh",
+            "207"
+          ],
+          "zh": [
+            "太平出入境管理处",
+            "207"
+          ]
+        }
+      },
+      {
+        "code": "208",
+        "name": {
+          "vi": "XNC Thái Nguyên",
+          "en": "Immigration Office of Thai Nguyen",
+          "zh": "太原出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Thái Nguyên",
+            "XNC Thai Nguyen",
+            "208"
+          ],
+          "en": [
+            "Immigration Office of Thai Nguyen",
+            "208"
+          ],
+          "zh": [
+            "太原出入境管理处",
+            "208"
+          ]
+        }
+      },
+      {
+        "code": "209",
+        "name": {
+          "vi": "XNC Thanh Hoá",
+          "en": "Immigration Office of Thanh Hoa",
+          "zh": "清化出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Thanh Hoá",
+            "XNC Thanh Hoa",
+            "209"
+          ],
+          "en": [
+            "Immigration Office of Thanh Hoa",
+            "209"
+          ],
+          "zh": [
+            "清化出入境管理处",
+            "209"
+          ]
+        }
+      },
+      {
+        "code": "21",
+        "name": {
+          "vi": "Cửa khẩu Hà Tiên",
+          "en": "Ha Tien Border Gate",
+          "zh": "河仙口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Hà Tiên",
+            "Cua khau Ha Tien",
+            "21",
+            "Hà Tiên",
+            "Ha Tien"
+          ],
+          "en": [
+            "Ha Tien Border Gate",
+            "21",
+            "Ha Tien"
+          ],
+          "zh": [
+            "河仙口岸",
+            "21",
+            "河仙"
+          ]
+        }
+      },
+      {
+        "code": "210",
+        "name": {
+          "vi": "XNC Thành phố Hồ Chí Minh",
+          "en": "Immigration Office of Thanh pho Ho Chi Minh",
+          "zh": "胡志明市出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Thành phố Hồ Chí Minh",
+            "XNC Thanh pho Ho Chi Minh",
+            "210"
+          ],
+          "en": [
+            "Immigration Office of Thanh pho Ho Chi Minh",
+            "210"
+          ],
+          "zh": [
+            "胡志明市出入境管理处",
+            "210"
+          ]
+        }
+      },
+      {
+        "code": "211",
+        "name": {
+          "vi": "XNC Thừa Thiên Huế",
+          "en": "Immigration Office of Thua Thien Hue",
+          "zh": "承天顺化出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Thừa Thiên Huế",
+            "XNC Thua Thien Hue",
+            "211"
+          ],
+          "en": [
+            "Immigration Office of Thua Thien Hue",
+            "211"
+          ],
+          "zh": [
+            "承天顺化出入境管理处",
+            "211"
+          ]
+        }
+      },
+      {
+        "code": "212",
+        "name": {
+          "vi": "XNC Tiền Giang",
+          "en": "Immigration Office of Tien Giang",
+          "zh": "前江出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Tiền Giang",
+            "XNC Tien Giang",
+            "212"
+          ],
+          "en": [
+            "Immigration Office of Tien Giang",
+            "212"
+          ],
+          "zh": [
+            "前江出入境管理处",
+            "212"
+          ]
+        }
+      },
+      {
+        "code": "213",
+        "name": {
+          "vi": "XNC Trà Vinh",
+          "en": "Immigration Office of Tra Vinh",
+          "zh": "茶荣出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Trà Vinh",
+            "XNC Tra Vinh",
+            "213"
+          ],
+          "en": [
+            "Immigration Office of Tra Vinh",
+            "213"
+          ],
+          "zh": [
+            "茶荣出入境管理处",
+            "213"
+          ]
+        }
+      },
+      {
+        "code": "214",
+        "name": {
+          "vi": "XNC Tuyên Quang",
+          "en": "Immigration Office of Tuyen Quang",
+          "zh": "宣光出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Tuyên Quang",
+            "XNC Tuyen Quang",
+            "214"
+          ],
+          "en": [
+            "Immigration Office of Tuyen Quang",
+            "214"
+          ],
+          "zh": [
+            "宣光出入境管理处",
+            "214"
+          ]
+        }
+      },
+      {
+        "code": "215",
+        "name": {
+          "vi": "XNC Vĩnh Long",
+          "en": "Immigration Office of Vinh Long",
+          "zh": "永隆出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Vĩnh Long",
+            "XNC Vinh Long",
+            "215"
+          ],
+          "en": [
+            "Immigration Office of Vinh Long",
+            "215"
+          ],
+          "zh": [
+            "永隆出入境管理处",
+            "215"
+          ]
+        }
+      },
+      {
+        "code": "216",
+        "name": {
+          "vi": "XNC Vĩnh Phúc",
+          "en": "Immigration Office of Vinh Phuc",
+          "zh": "永福出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Vĩnh Phúc",
+            "XNC Vinh Phuc",
+            "216"
+          ],
+          "en": [
+            "Immigration Office of Vinh Phuc",
+            "216"
+          ],
+          "zh": [
+            "永福出入境管理处",
+            "216"
+          ]
+        }
+      },
+      {
+        "code": "217",
+        "name": {
+          "vi": "XNC Yên Bái",
+          "en": "Immigration Office of Yen Bai",
+          "zh": "安沛出入境管理处"
+        },
+        "aliases": {
+          "vi": [
+            "XNC Yên Bái",
+            "XNC Yen Bai",
+            "217"
+          ],
+          "en": [
+            "Immigration Office of Yen Bai",
+            "217"
+          ],
+          "zh": [
+            "安沛出入境管理处",
+            "217"
+          ]
+        }
+      },
+      {
+        "code": "218",
+        "name": {
+          "vi": "Bộ Ngoại Giao",
+          "en": "Ministry of Foreign Affairs",
+          "zh": "外交部"
+        },
+        "aliases": {
+          "vi": [
+            "Bộ Ngoại Giao",
+            "Bo Ngoai Giao",
+            "218"
+          ],
+          "en": [
+            "Ministry of Foreign Affairs",
+            "218"
+          ],
+          "zh": [
+            "外交部",
+            "218"
+          ]
+        }
+      },
+      {
+        "code": "219",
+        "name": {
+          "vi": "Cảng Ba Ngòi",
+          "en": "Ba Ngoi Port",
+          "zh": "巴外港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Ba Ngòi",
+            "Cang Ba Ngoi",
+            "219",
+            "Ba Ngòi",
+            "Ba Ngoi"
+          ],
+          "en": [
+            "Ba Ngoi Port",
+            "219",
+            "Ba Ngoi"
+          ],
+          "zh": [
+            "巴外港",
+            "219",
+            "巴外"
+          ]
+        }
+      },
+      {
+        "code": "22",
+        "name": {
+          "vi": "Cửa khẩu Hà Tiên",
+          "en": "Ha Tien Border Gate",
+          "zh": "河仙口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Hà Tiên",
+            "Cua khau Ha Tien",
+            "22",
+            "Hà Tiên",
+            "Ha Tien"
+          ],
+          "en": [
+            "Ha Tien Border Gate",
+            "22",
+            "Ha Tien"
+          ],
+          "zh": [
+            "河仙口岸",
+            "22",
+            "河仙"
+          ]
+        }
+      },
+      {
+        "code": "220",
+        "name": {
+          "vi": "Cảng Bến Lức",
+          "en": "Ben Luc Port",
+          "zh": "边沥港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Bến Lức",
+            "Cang Ben Luc",
+            "220",
+            "Bến Lức",
+            "Ben Luc"
+          ],
+          "en": [
+            "Ben Luc Port",
+            "220",
+            "Ben Luc"
+          ],
+          "zh": [
+            "边沥港",
+            "220",
+            "边沥"
+          ]
+        }
+      },
+      {
+        "code": "221",
+        "name": {
+          "vi": "Cảng Bến Thuỷ",
+          "en": "Ben Thuy Port",
+          "zh": "边水港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Bến Thuỷ",
+            "Cang Ben Thuy",
+            "221",
+            "Bến Thuỷ",
+            "Ben Thuy"
+          ],
+          "en": [
+            "Ben Thuy Port",
+            "221",
+            "Ben Thuy"
+          ],
+          "zh": [
+            "边水港",
+            "221",
+            "边水"
+          ]
+        }
+      },
+      {
+        "code": "222",
+        "name": {
+          "vi": "Cảng Bình Định",
+          "en": "Binh Dinh Port",
+          "zh": "平定港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Bình Định",
+            "Cang Binh Dinh",
+            "222",
+            "Bình Định",
+            "Binh Dinh"
+          ],
+          "en": [
+            "Binh Dinh Port",
+            "222",
+            "Binh Dinh"
+          ],
+          "zh": [
+            "平定港",
+            "222",
+            "平定"
+          ]
+        }
+      },
+      {
+        "code": "223",
+        "name": {
+          "vi": "Cảng Bình Trị",
+          "en": "Binh Tri Port",
+          "zh": "平治港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Bình Trị",
+            "Cang Binh Tri",
+            "223",
+            "Bình Trị",
+            "Binh Tri"
+          ],
+          "en": [
+            "Binh Tri Port",
+            "223",
+            "Binh Tri"
+          ],
+          "zh": [
+            "平治港",
+            "223",
+            "平治"
+          ]
+        }
+      },
+      {
+        "code": "224",
+        "name": {
+          "vi": "Cảng Cẩm Phả",
+          "en": "Cam Pha Port",
+          "zh": "锦普港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Cẩm Phả",
+            "Cang Cam Pha",
+            "224",
+            "Cẩm Phả",
+            "Cam Pha"
+          ],
+          "en": [
+            "Cam Pha Port",
+            "224",
+            "Cam Pha"
+          ],
+          "zh": [
+            "锦普港",
+            "224",
+            "锦普"
+          ]
+        }
+      },
+      {
+        "code": "225",
+        "name": {
+          "vi": "Cảng Cần Thơ",
+          "en": "Can Tho Port",
+          "zh": "芹苴港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Cần Thơ",
+            "Cang Can Tho",
+            "225",
+            "Cần Thơ",
+            "Can Tho"
+          ],
+          "en": [
+            "Can Tho Port",
+            "225",
+            "Can Tho"
+          ],
+          "zh": [
+            "芹苴港",
+            "225",
+            "芹苴"
+          ]
+        }
+      },
+      {
+        "code": "226",
+        "name": {
+          "vi": "Cảng Chân Mây",
+          "en": "Chan May Port",
+          "zh": "真云港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Chân Mây",
+            "Cang Chan May",
+            "226",
+            "Chân Mây",
+            "Chan May"
+          ],
+          "en": [
+            "Chan May Port",
+            "226",
+            "Chan May"
+          ],
+          "zh": [
+            "真云港",
+            "226",
+            "真云"
+          ]
+        }
+      },
+      {
+        "code": "227",
+        "name": {
+          "vi": "Cảng Cửa Lò",
+          "en": "Cua Lo Port",
+          "zh": "炉门港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Cửa Lò",
+            "Cang Cua Lo",
+            "227",
+            "Cửa Lò",
+            "Cua Lo"
+          ],
+          "en": [
+            "Cua Lo Port",
+            "227",
+            "Cua Lo"
+          ],
+          "zh": [
+            "炉门港",
+            "227",
+            "炉门"
+          ]
+        }
+      },
+      {
+        "code": "228",
+        "name": {
+          "vi": "Cảng Cửa Ông",
+          "en": "Cua Ong Port",
+          "zh": "翁门港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Cửa Ông",
+            "Cang Cua Ong",
+            "228",
+            "Cửa Ông",
+            "Cua Ong"
+          ],
+          "en": [
+            "Cua Ong Port",
+            "228",
+            "Cua Ong"
+          ],
+          "zh": [
+            "翁门港",
+            "228",
+            "翁门"
+          ]
+        }
+      },
+      {
+        "code": "229",
+        "name": {
+          "vi": "Cảng Đà Nẵng",
+          "en": "Da Nang Port",
+          "zh": "岘港港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Đà Nẵng",
+            "Cang Da Nang",
+            "229",
+            "Đà Nẵng",
+            "Da Nang"
+          ],
+          "en": [
+            "Da Nang Port",
+            "229",
+            "Da Nang"
+          ],
+          "zh": [
+            "岘港港",
+            "229",
+            "岘港"
+          ]
+        }
+      },
+      {
+        "code": "23",
+        "name": {
+          "vi": "Cửa khẩu Hoa Lư",
+          "en": "Hoa Lu Border Gate",
+          "zh": "华闾口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Hoa Lư",
+            "Cua khau Hoa Lu",
+            "23",
+            "Hoa Lư",
+            "Hoa Lu"
+          ],
+          "en": [
+            "Hoa Lu Border Gate",
+            "23",
+            "Hoa Lu"
+          ],
+          "zh": [
+            "华闾口岸",
+            "23",
+            "华闾"
+          ]
+        }
+      },
+      {
+        "code": "230",
+        "name": {
+          "vi": "Cảng Đầm Môn",
+          "en": "Dam Mon Port",
+          "zh": "潭门港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Đầm Môn",
+            "Cang Dam Mon",
+            "230",
+            "Đầm Môn",
+            "Dam Mon"
+          ],
+          "en": [
+            "Dam Mon Port",
+            "230",
+            "Dam Mon"
+          ],
+          "zh": [
+            "潭门港",
+            "230",
+            "潭门"
+          ]
+        }
+      },
+      {
+        "code": "231",
+        "name": {
+          "vi": "Cảng Diêm Điền",
+          "en": "Diem Dien Port",
+          "zh": "盐田港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Diêm Điền",
+            "Cang Diem Dien",
+            "231",
+            "Diêm Điền",
+            "Diem Dien"
+          ],
+          "en": [
+            "Diem Dien Port",
+            "231",
+            "Diem Dien"
+          ],
+          "zh": [
+            "盐田港",
+            "231",
+            "盐田"
+          ]
+        }
+      },
+      {
+        "code": "232",
+        "name": {
+          "vi": "Cảng Đồng Nai",
+          "en": "Dong Nai Port",
+          "zh": "同奈港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Đồng Nai",
+            "Cang Dong Nai",
+            "232",
+            "Đồng Nai",
+            "Dong Nai"
+          ],
+          "en": [
+            "Dong Nai Port",
+            "232",
+            "Dong Nai"
+          ],
+          "zh": [
+            "同奈港",
+            "232",
+            "同奈"
+          ]
+        }
+      },
+      {
+        "code": "233",
+        "name": {
+          "vi": "Cảng Đồng Tháp",
+          "en": "Dong Thap Port",
+          "zh": "同塔港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Đồng Tháp",
+            "Cang Dong Thap",
+            "233",
+            "Đồng Tháp",
+            "Dong Thap"
+          ],
+          "en": [
+            "Dong Thap Port",
+            "233",
+            "Dong Thap"
+          ],
+          "zh": [
+            "同塔港",
+            "233",
+            "同塔"
+          ]
+        }
+      },
+      {
+        "code": "234",
+        "name": {
+          "vi": "Cảng Dung Quất",
+          "en": "Dung Quat Port",
+          "zh": "榕桔港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Dung Quất",
+            "Cang Dung Quat",
+            "234",
+            "Dung Quất",
+            "Dung Quat"
+          ],
+          "en": [
+            "Dung Quat Port",
+            "234",
+            "Dung Quat"
+          ],
+          "zh": [
+            "榕桔港",
+            "234",
+            "榕桔"
+          ]
+        }
+      },
+      {
+        "code": "235",
+        "name": {
+          "vi": "Cảng Gianh",
+          "en": "Gianh Port",
+          "zh": "争江港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Gianh",
+            "Cang Gianh",
+            "235",
+            "Gianh"
+          ],
+          "en": [
+            "Gianh Port",
+            "235",
+            "Gianh"
+          ],
+          "zh": [
+            "争江港",
+            "235",
+            "争江"
+          ]
+        }
+      },
+      {
+        "code": "236",
+        "name": {
+          "vi": "Cảng Hải Phòng",
+          "en": "Hai Phong Port",
+          "zh": "海防港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Hải Phòng",
+            "Cang Hai Phong",
+            "236",
+            "Hải Phòng",
+            "Hai Phong"
+          ],
+          "en": [
+            "Hai Phong Port",
+            "236",
+            "Hai Phong"
+          ],
+          "zh": [
+            "海防港",
+            "236",
+            "海防"
+          ]
+        }
+      },
+      {
+        "code": "237",
+        "name": {
+          "vi": "Cảng Hòn Chông",
+          "en": "Hon Chong Port",
+          "zh": "石岛港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Hòn Chông",
+            "Cang Hon Chong",
+            "237",
+            "Hòn Chông",
+            "Hon Chong"
+          ],
+          "en": [
+            "Hon Chong Port",
+            "237",
+            "Hon Chong"
+          ],
+          "zh": [
+            "石岛港",
+            "237",
+            "石岛"
+          ]
+        }
+      },
+      {
+        "code": "238",
+        "name": {
+          "vi": "Cảng Hòn Gai",
+          "en": "Hon Gai Port",
+          "zh": "鸿基港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Hòn Gai",
+            "Cang Hon Gai",
+            "238",
+            "Hòn Gai",
+            "Hon Gai"
+          ],
+          "en": [
+            "Hon Gai Port",
+            "238",
+            "Hon Gai"
+          ],
+          "zh": [
+            "鸿基港",
+            "238",
+            "鸿基"
+          ]
+        }
+      },
+      {
+        "code": "239",
+        "name": {
+          "vi": "Cảng Kỳ Hà",
+          "en": "Ky Ha Port",
+          "zh": "奇河港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Kỳ Hà",
+            "Cang Ky Ha",
+            "239",
+            "Kỳ Hà",
+            "Ky Ha"
+          ],
+          "en": [
+            "Ky Ha Port",
+            "239",
+            "Ky Ha"
+          ],
+          "zh": [
+            "奇河港",
+            "239",
+            "奇河"
+          ]
+        }
+      },
+      {
+        "code": "24",
+        "name": {
+          "vi": "Cửa khẩu Hữu Nghị",
+          "en": "Huu Nghi Border Gate",
+          "zh": "友谊关口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Hữu Nghị",
+            "Cua khau Huu Nghi",
+            "24",
+            "Hữu Nghị",
+            "Huu Nghi"
+          ],
+          "en": [
+            "Huu Nghi Border Gate",
+            "24",
+            "Huu Nghi"
+          ],
+          "zh": [
+            "友谊关口岸",
+            "24",
+            "友谊关"
+          ]
+        }
+      },
+      {
+        "code": "240",
+        "name": {
+          "vi": "Cảng Liên Hương",
+          "en": "Lien Huong Port",
+          "zh": "莲香港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Liên Hương",
+            "Cang Lien Huong",
+            "240",
+            "Liên Hương",
+            "Lien Huong"
+          ],
+          "en": [
+            "Lien Huong Port",
+            "240",
+            "Lien Huong"
+          ],
+          "zh": [
+            "莲香港",
+            "240",
+            "莲香"
+          ]
+        }
+      },
+      {
+        "code": "241",
+        "name": {
+          "vi": "Cảng Mỹ Tho",
+          "en": "My Tho Port",
+          "zh": "美湫港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Mỹ Tho",
+            "Cang My Tho",
+            "241",
+            "Mỹ Tho",
+            "My Tho"
+          ],
+          "en": [
+            "My Tho Port",
+            "241",
+            "My Tho"
+          ],
+          "zh": [
+            "美湫港",
+            "241",
+            "美湫"
+          ]
+        }
+      },
+      {
+        "code": "242",
+        "name": {
+          "vi": "Cảng Mỹ Thới",
+          "en": "My Thoi Port",
+          "zh": "美泰港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Mỹ Thới",
+            "Cang My Thoi",
+            "242",
+            "Mỹ Thới",
+            "My Thoi"
+          ],
+          "en": [
+            "My Thoi Port",
+            "242",
+            "My Thoi"
+          ],
+          "zh": [
+            "美泰港",
+            "242",
+            "美泰"
+          ]
+        }
+      },
+      {
+        "code": "243",
+        "name": {
+          "vi": "Cảng Năm Căn",
+          "en": "Nam Can Port",
+          "zh": "南根港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Năm Căn",
+            "Cang Nam Can",
+            "243",
+            "Năm Căn",
+            "Nam Can"
+          ],
+          "en": [
+            "Nam Can Port",
+            "243",
+            "Nam Can"
+          ],
+          "zh": [
+            "南根港",
+            "243",
+            "南根"
+          ]
+        }
+      },
+      {
+        "code": "244",
+        "name": {
+          "vi": "Cảng Nha Trang",
+          "en": "Nha Trang Port",
+          "zh": "芽庄港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Nha Trang",
+            "Cang Nha Trang",
+            "244",
+            "Nha Trang"
+          ],
+          "en": [
+            "Nha Trang Port",
+            "244",
+            "Nha Trang"
+          ],
+          "zh": [
+            "芽庄港",
+            "244",
+            "芽庄"
+          ]
+        }
+      },
+      {
+        "code": "245",
+        "name": {
+          "vi": "Cảng Phú Quốc",
+          "en": "Phu Quoc Port",
+          "zh": "富国港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Phú Quốc",
+            "Cang Phu Quoc",
+            "245",
+            "Phú Quốc",
+            "Phu Quoc"
+          ],
+          "en": [
+            "Phu Quoc Port",
+            "245",
+            "Phu Quoc"
+          ],
+          "zh": [
+            "富国港",
+            "245",
+            "富国"
+          ]
+        }
+      },
+      {
+        "code": "246",
+        "name": {
+          "vi": "Cảng Phú Quý",
+          "en": "Phu Quy Port",
+          "zh": "富贵港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Phú Quý",
+            "Cang Phu Quy",
+            "246",
+            "Phú Quý",
+            "Phu Quy"
+          ],
+          "en": [
+            "Phu Quy Port",
+            "246",
+            "Phu Quy"
+          ],
+          "zh": [
+            "富贵港",
+            "246",
+            "富贵"
+          ]
+        }
+      },
+      {
+        "code": "25",
+        "name": {
+          "vi": "Cửa khẩu Lao Bảo",
+          "en": "Lao Bao Border Gate",
+          "zh": "劳保口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Lao Bảo",
+            "Cua khau Lao Bao",
+            "25",
+            "Lao Bảo",
+            "Lao Bao"
+          ],
+          "en": [
+            "Lao Bao Border Gate",
+            "25",
+            "Lao Bao"
+          ],
+          "zh": [
+            "劳保口岸",
+            "25",
+            "劳保"
+          ]
+        }
+      },
+      {
+        "code": "26",
+        "name": {
+          "vi": "Cửa khẩu Lào Cai",
+          "en": "Lao Cai Border Gate",
+          "zh": "老街口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Lào Cai",
+            "Cua khau Lao Cai",
+            "26",
+            "Lào Cai",
+            "Lao Cai"
+          ],
+          "en": [
+            "Lao Cai Border Gate",
+            "26",
+            "Lao Cai"
+          ],
+          "zh": [
+            "老街口岸",
+            "26",
+            "老街"
+          ]
+        }
+      },
+      {
+        "code": "27",
+        "name": {
+          "vi": "Cửa khẩu Mộc Bài",
+          "en": "Moc Bai Border Gate",
+          "zh": "木牌口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Mộc Bài",
+            "Cua khau Moc Bai",
+            "27",
+            "Mộc Bài",
+            "Moc Bai"
+          ],
+          "en": [
+            "Moc Bai Border Gate",
+            "27",
+            "Moc Bai"
+          ],
+          "zh": [
+            "木牌口岸",
+            "27",
+            "木牌"
+          ]
+        }
+      },
+      {
+        "code": "28",
+        "name": {
+          "vi": "Cửa khẩu Móng Cái",
+          "en": "Mong Cai Border Gate",
+          "zh": "芒街口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Móng Cái",
+            "Cua khau Mong Cai",
+            "28",
+            "Móng Cái",
+            "Mong Cai"
+          ],
+          "en": [
+            "Mong Cai Border Gate",
+            "28",
+            "Mong Cai"
+          ],
+          "zh": [
+            "芒街口岸",
+            "28",
+            "芒街"
+          ]
+        }
+      },
+      {
+        "code": "29",
+        "name": {
+          "vi": "Cửa khẩu Na Mèo",
+          "en": "Na Meo Border Gate",
+          "zh": "那猫口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Na Mèo",
+            "Cua khau Na Meo",
+            "29",
+            "Na Mèo",
+            "Na Meo"
+          ],
+          "en": [
+            "Na Meo Border Gate",
+            "29",
+            "Na Meo"
+          ],
+          "zh": [
+            "那猫口岸",
+            "29",
+            "那猫"
+          ]
+        }
+      },
+      {
+        "code": "3",
+        "name": {
+          "vi": "Cảng Quy Nhơn",
+          "en": "Quy Nhon Port",
+          "zh": "归仁港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Quy Nhơn",
+            "Cang Quy Nhon",
+            "3",
+            "Quy Nhơn",
+            "Quy Nhon"
+          ],
+          "en": [
+            "Quy Nhon Port",
+            "3",
+            "Quy Nhon"
+          ],
+          "zh": [
+            "归仁港",
+            "3",
+            "归仁"
+          ]
+        }
+      },
+      {
+        "code": "30",
+        "name": {
+          "vi": "Cửa khẩu Nậm Cắn",
+          "en": "Nam Can Border Gate",
+          "zh": "南干口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Nậm Cắn",
+            "Cua khau Nam Can",
+            "30",
+            "Nậm Cắn",
+            "Nam Can"
+          ],
+          "en": [
+            "Nam Can Border Gate",
+            "30",
+            "Nam Can"
+          ],
+          "zh": [
+            "南干口岸",
+            "30",
+            "南干"
+          ]
+        }
+      },
+      {
+        "code": "31",
+        "name": {
+          "vi": "Cửa khẩu Sông Tiền",
+          "en": "Song Tien Border Gate",
+          "zh": "前江口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Sông Tiền",
+            "Cua khau Song Tien",
+            "31",
+            "Sông Tiền",
+            "Song Tien"
+          ],
+          "en": [
+            "Song Tien Border Gate",
+            "31",
+            "Song Tien"
+          ],
+          "zh": [
+            "前江口岸",
+            "31",
+            "前江"
+          ]
+        }
+      },
+      {
+        "code": "32",
+        "name": {
+          "vi": "Cửa khẩu Tà Lùng",
+          "en": "Ta Lung Border Gate",
+          "zh": "茶岭口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Tà Lùng",
+            "Cua khau Ta Lung",
+            "32",
+            "Tà Lùng",
+            "Ta Lung"
+          ],
+          "en": [
+            "Ta Lung Border Gate",
+            "32",
+            "Ta Lung"
+          ],
+          "zh": [
+            "茶岭口岸",
+            "32",
+            "茶岭"
+          ]
+        }
+      },
+      {
+        "code": "33",
+        "name": {
+          "vi": "Cửa khẩu Tây Trang",
+          "en": "Tay Trang Border Gate",
+          "zh": "西庄口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Tây Trang",
+            "Cua khau Tay Trang",
+            "33",
+            "Tây Trang",
+            "Tay Trang"
+          ],
+          "en": [
+            "Tay Trang Border Gate",
+            "33",
+            "Tay Trang"
+          ],
+          "zh": [
+            "西庄口岸",
+            "33",
+            "西庄"
+          ]
+        }
+      },
+      {
+        "code": "34",
+        "name": {
+          "vi": "Cửa khẩu Thanh Thủy",
+          "en": "Thanh Thuy Border Gate",
+          "zh": "清水口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Thanh Thủy",
+            "Cua khau Thanh Thuy",
+            "34",
+            "Thanh Thủy",
+            "Thanh Thuy"
+          ],
+          "en": [
+            "Thanh Thuy Border Gate",
+            "34",
+            "Thanh Thuy"
+          ],
+          "zh": [
+            "清水口岸",
+            "34",
+            "清水"
+          ]
+        }
+      },
+      {
+        "code": "35",
+        "name": {
+          "vi": "Cửa khẩu Tịnh Biên",
+          "en": "Tinh Bien Border Gate",
+          "zh": "静边口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Tịnh Biên",
+            "Cua khau Tinh Bien",
+            "35",
+            "Tịnh Biên",
+            "Tinh Bien"
+          ],
+          "en": [
+            "Tinh Bien Border Gate",
+            "35",
+            "Tinh Bien"
+          ],
+          "zh": [
+            "静边口岸",
+            "35",
+            "静边"
+          ]
+        }
+      },
+      {
+        "code": "36",
+        "name": {
+          "vi": "Cửa khẩu Xa Mát",
+          "en": "Xa Mat Border Gate",
+          "zh": "沙马口岸"
+        },
+        "aliases": {
+          "vi": [
+            "Cửa khẩu Xa Mát",
+            "Cua khau Xa Mat",
+            "36",
+            "Xa Mát",
+            "Xa Mat"
+          ],
+          "en": [
+            "Xa Mat Border Gate",
+            "36",
+            "Xa Mat"
+          ],
+          "zh": [
+            "沙马口岸",
+            "36",
+            "沙马"
+          ]
+        }
+      },
+      {
+        "code": "37",
+        "name": {
+          "vi": "Cục lãnh sự",
+          "en": "Consular Department",
+          "zh": "领事局"
+        },
+        "aliases": {
+          "vi": [
+            "Cục lãnh sự",
+            "Cuc lanh su",
+            "37"
+          ],
+          "en": [
+            "Consular Department",
+            "37"
+          ],
+          "zh": [
+            "领事局",
+            "37"
+          ]
+        }
+      },
+      {
+        "code": "38",
+        "name": {
+          "vi": "Cục quản lý XNC",
+          "en": "Vietnam Immigration Department",
+          "zh": "越南出入境管理局"
+        },
+        "aliases": {
+          "vi": [
+            "Cục quản lý XNC",
+            "Cuc quan ly XNC",
+            "38"
+          ],
+          "en": [
+            "Vietnam Immigration Department",
+            "38"
+          ],
+          "zh": [
+            "越南出入境管理局",
+            "38"
+          ]
+        }
+      },
+      {
+        "code": "39",
+        "name": {
+          "vi": "Cục quản lý XNC Tại Đà Nẵng",
+          "en": "Immigration Department in Da Nang",
+          "zh": "岘港出入境管理局"
+        },
+        "aliases": {
+          "vi": [
+            "Cục quản lý XNC Tại Đà Nẵng",
+            "Cuc quan ly XNC Tai Da Nang",
+            "39"
+          ],
+          "en": [
+            "Immigration Department in Da Nang",
+            "39"
+          ],
+          "zh": [
+            "岘港出入境管理局",
+            "39"
+          ]
+        }
+      },
+      {
+        "code": "4",
+        "name": {
+          "vi": "Cảng Sa Kỳ",
+          "en": "Sa Ky Port",
+          "zh": "沙岐港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Sa Kỳ",
+            "Cang Sa Ky",
+            "4",
+            "Sa Kỳ",
+            "Sa Ky"
+          ],
+          "en": [
+            "Sa Ky Port",
+            "4",
+            "Sa Ky"
+          ],
+          "zh": [
+            "沙岐港",
+            "4",
+            "沙岐"
+          ]
+        }
+      },
+      {
+        "code": "40",
+        "name": {
+          "vi": "Cục quản lý XNC Tại TPHCM",
+          "en": "Immigration Department in Ho Chi Minh City",
+          "zh": "胡志明市出入境管理局"
+        },
+        "aliases": {
+          "vi": [
+            "Cục quản lý XNC Tại TPHCM",
+            "Cuc quan ly XNC Tai TPHCM",
+            "40"
+          ],
+          "en": [
+            "Immigration Department in Ho Chi Minh City",
+            "40"
+          ],
+          "zh": [
+            "胡志明市出入境管理局",
+            "40"
+          ]
+        }
+      },
+      {
+        "code": "400",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại CHILE",
+          "en": "Embassy of Vietnam in Chile",
+          "zh": "越南驻智利大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại CHILE",
+            "Dai su quan Viet Nam tai CHILE",
+            "400"
+          ],
+          "en": [
+            "Embassy of Vietnam in Chile",
+            "400"
+          ],
+          "zh": [
+            "越南驻智利大使馆",
+            "400"
+          ]
+        }
+      },
+      {
+        "code": "41",
+        "name": {
+          "vi": "Cục quản lý XNC Việt Nam",
+          "en": "Vietnam Immigration Department",
+          "zh": "越南出入境管理局"
+        },
+        "aliases": {
+          "vi": [
+            "Cục quản lý XNC Việt Nam",
+            "Cuc quan ly XNC Viet Nam",
+            "41"
+          ],
+          "en": [
+            "Vietnam Immigration Department",
+            "41"
+          ],
+          "zh": [
+            "越南出入境管理局",
+            "41"
+          ]
+        }
+      },
+      {
+        "code": "42",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam Tại Slovakia",
+          "en": "Embassy of Vietnam in Slovakia",
+          "zh": "越南驻斯洛伐克大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam Tại Slovakia",
+            "Dai su quan Viet Nam Tai Slovakia",
+            "42"
+          ],
+          "en": [
+            "Embassy of Vietnam in Slovakia",
+            "42"
+          ],
+          "zh": [
+            "越南驻斯洛伐克大使馆",
+            "42"
+          ]
+        }
+      },
+      {
+        "code": "43",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại A-rập Xê út",
+          "en": "Embassy of Vietnam in Saudi Arabia",
+          "zh": "越南驻沙特阿拉伯大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại A-rập Xê út",
+            "Dai su quan Viet Nam tai A-rap Xe ut",
+            "43"
+          ],
+          "en": [
+            "Embassy of Vietnam in Saudi Arabia",
+            "43"
+          ],
+          "zh": [
+            "越南驻沙特阿拉伯大使馆",
+            "43"
+          ]
+        }
+      },
+      {
+        "code": "44",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Abu Dhabi - U.A.E",
+          "en": "Embassy of Vietnam in Abu Dhabi - United Arab Emirates",
+          "zh": "越南驻阿布扎比 - 阿联酋大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Abu Dhabi - U.A.E",
+            "Dai su quan Viet Nam tai Abu Dhabi - U.A.E",
+            "44"
+          ],
+          "en": [
+            "Embassy of Vietnam in Abu Dhabi - United Arab Emirates",
+            "44"
+          ],
+          "zh": [
+            "越南驻阿布扎比 - 阿联酋大使馆",
+            "44"
+          ]
+        }
+      },
+      {
+        "code": "45",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Ai Cập",
+          "en": "Embassy of Vietnam in Egypt",
+          "zh": "越南驻埃及大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Ai Cập",
+            "Dai su quan Viet Nam tai Ai Cap",
+            "45"
+          ],
+          "en": [
+            "Embassy of Vietnam in Egypt",
+            "45"
+          ],
+          "zh": [
+            "越南驻埃及大使馆",
+            "45"
+          ]
+        }
+      },
+      {
+        "code": "46",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại An-giê-ri",
+          "en": "Embassy of Vietnam in Algeria",
+          "zh": "越南驻阿尔及利亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại An-giê-ri",
+            "Dai su quan Viet Nam tai An-gie-ri",
+            "46"
+          ],
+          "en": [
+            "Embassy of Vietnam in Algeria",
+            "46"
+          ],
+          "zh": [
+            "越南驻阿尔及利亚大使馆",
+            "46"
+          ]
+        }
+      },
+      {
+        "code": "47",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Angola",
+          "en": "Embassy of Vietnam in Angola",
+          "zh": "越南驻安哥拉大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Angola",
+            "Dai su quan Viet Nam tai Angola",
+            "47"
+          ],
+          "en": [
+            "Embassy of Vietnam in Angola",
+            "47"
+          ],
+          "zh": [
+            "越南驻安哥拉大使馆",
+            "47"
+          ]
+        }
+      },
+      {
+        "code": "48",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Anh",
+          "en": "Embassy of Vietnam in United Kingdom",
+          "zh": "越南驻英国大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Anh",
+            "Dai su quan Viet Nam tai Anh",
+            "48"
+          ],
+          "en": [
+            "Embassy of Vietnam in United Kingdom",
+            "48"
+          ],
+          "zh": [
+            "越南驻英国大使馆",
+            "48"
+          ]
+        }
+      },
+      {
+        "code": "49",
+        "name": {
+          "vi": "Đại sự quán Việt Nam tại Ankara - Thổ Nhĩ Kỳ",
+          "en": "Embassy of Vietnam in Ankara - Turkey",
+          "zh": "越南驻安卡拉 - 土耳其大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sự quán Việt Nam tại Ankara - Thổ Nhĩ Kỳ",
+            "Dai su quan Viet Nam tai Ankara - Tho Nhi Ky",
+            "49"
+          ],
+          "en": [
+            "Embassy of Vietnam in Ankara - Turkey",
+            "49"
+          ],
+          "zh": [
+            "越南驻安卡拉 - 土耳其大使馆",
+            "49"
+          ]
+        }
+      },
+      {
+        "code": "5",
+        "name": {
+          "vi": "Cảng Thanh Hoá",
+          "en": "Thanh Hoa Port",
+          "zh": "清化港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Thanh Hoá",
+            "Cang Thanh Hoa",
+            "5",
+            "Thanh Hoá",
+            "Thanh Hoa"
+          ],
+          "en": [
+            "Thanh Hoa Port",
+            "5",
+            "Thanh Hoa"
+          ],
+          "zh": [
+            "清化港",
+            "5",
+            "清化"
+          ]
+        }
+      },
+      {
+        "code": "50",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Argentina",
+          "en": "Embassy of Vietnam in Argentina",
+          "zh": "越南驻阿根廷大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Argentina",
+            "Dai su quan Viet Nam tai Argentina",
+            "50"
+          ],
+          "en": [
+            "Embassy of Vietnam in Argentina",
+            "50"
+          ],
+          "zh": [
+            "越南驻阿根廷大使馆",
+            "50"
+          ]
+        }
+      },
+      {
+        "code": "51",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Ba Lan",
+          "en": "Embassy of Vietnam in Poland",
+          "zh": "越南驻波兰大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Ba Lan",
+            "Dai su quan Viet Nam tai Ba Lan",
+            "51"
+          ],
+          "en": [
+            "Embassy of Vietnam in Poland",
+            "51"
+          ],
+          "zh": [
+            "越南驻波兰大使馆",
+            "51"
+          ]
+        }
+      },
+      {
+        "code": "52",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Bắc Kinh - Trung Quốc",
+          "en": "Embassy of Vietnam in Beijing - China",
+          "zh": "越南驻北京 - 中国大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Bắc Kinh - Trung Quốc",
+            "Dai su quan Viet Nam tai Bac Kinh - Trung Quoc",
+            "52"
+          ],
+          "en": [
+            "Embassy of Vietnam in Beijing - China",
+            "52"
+          ],
+          "zh": [
+            "越南驻北京 - 中国大使馆",
+            "52"
+          ]
+        }
+      },
+      {
+        "code": "53",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Bangladesh",
+          "en": "Embassy of Vietnam in Bangladesh",
+          "zh": "越南驻孟加拉国大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Bangladesh",
+            "Dai su quan Viet Nam tai Bangladesh",
+            "53"
+          ],
+          "en": [
+            "Embassy of Vietnam in Bangladesh",
+            "53"
+          ],
+          "zh": [
+            "越南驻孟加拉国大使馆",
+            "53"
+          ]
+        }
+      },
+      {
+        "code": "54",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Belarus",
+          "en": "Embassy of Vietnam in Belarus",
+          "zh": "越南驻白俄罗斯大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Belarus",
+            "Dai su quan Viet Nam tai Belarus",
+            "54"
+          ],
+          "en": [
+            "Embassy of Vietnam in Belarus",
+            "54"
+          ],
+          "zh": [
+            "越南驻白俄罗斯大使馆",
+            "54"
+          ]
+        }
+      },
+      {
+        "code": "55",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Berlin - CHLB Đức",
+          "en": "Embassy of Vietnam in Berlin - Germany",
+          "zh": "越南驻柏林 - 德国大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Berlin - CHLB Đức",
+            "Dai su quan Viet Nam tai Berlin - CHLB Duc",
+            "55"
+          ],
+          "en": [
+            "Embassy of Vietnam in Berlin - Germany",
+            "55"
+          ],
+          "zh": [
+            "越南驻柏林 - 德国大使馆",
+            "55"
+          ]
+        }
+      },
+      {
+        "code": "56",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Bỉ",
+          "en": "Embassy of Vietnam in Belgium",
+          "zh": "越南驻比利时大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Bỉ",
+            "Dai su quan Viet Nam tai Bi",
+            "56"
+          ],
+          "en": [
+            "Embassy of Vietnam in Belgium",
+            "56"
+          ],
+          "zh": [
+            "越南驻比利时大使馆",
+            "56"
+          ]
+        }
+      },
+      {
+        "code": "57",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Brazil",
+          "en": "Embassy of Vietnam in Brazil",
+          "zh": "越南驻巴西大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Brazil",
+            "Dai su quan Viet Nam tai Brazil",
+            "57"
+          ],
+          "en": [
+            "Embassy of Vietnam in Brazil",
+            "57"
+          ],
+          "zh": [
+            "越南驻巴西大使馆",
+            "57"
+          ]
+        }
+      },
+      {
+        "code": "58",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Brunei",
+          "en": "Embassy of Vietnam in Brunei",
+          "zh": "越南驻文莱大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Brunei",
+            "Dai su quan Viet Nam tai Brunei",
+            "58"
+          ],
+          "en": [
+            "Embassy of Vietnam in Brunei",
+            "58"
+          ],
+          "zh": [
+            "越南驻文莱大使馆",
+            "58"
+          ]
+        }
+      },
+      {
+        "code": "59",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Bun-ga-ri",
+          "en": "Embassy of Vietnam in Bulgaria",
+          "zh": "越南驻保加利亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Bun-ga-ri",
+            "Dai su quan Viet Nam tai Bun-ga-ri",
+            "59"
+          ],
+          "en": [
+            "Embassy of Vietnam in Bulgaria",
+            "59"
+          ],
+          "zh": [
+            "越南驻保加利亚大使馆",
+            "59"
+          ]
+        }
+      },
+      {
+        "code": "6",
+        "name": {
+          "vi": "Cảng Thị Nại",
+          "en": "Thi Nai Port",
+          "zh": "施耐港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Thị Nại",
+            "Cang Thi Nai",
+            "6",
+            "Thị Nại",
+            "Thi Nai"
+          ],
+          "en": [
+            "Thi Nai Port",
+            "6",
+            "Thi Nai"
+          ],
+          "zh": [
+            "施耐港",
+            "6",
+            "施耐"
+          ]
+        }
+      },
+      {
+        "code": "60",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại CHDCND Triều Tiên",
+          "en": "Embassy of Vietnam in North Korea",
+          "zh": "越南驻朝鲜大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại CHDCND Triều Tiên",
+            "Dai su quan Viet Nam tai CHDCND Trieu Tien",
+            "60"
+          ],
+          "en": [
+            "Embassy of Vietnam in North Korea",
+            "60"
+          ],
+          "zh": [
+            "越南驻朝鲜大使馆",
+            "60"
+          ]
+        }
+      },
+      {
+        "code": "61",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại CHLB Đức - Văn phòng Bonn",
+          "en": "Embassy of Vietnam in Germany - Van phong Bonn",
+          "zh": "越南驻德国 - 波恩办事处大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại CHLB Đức - Văn phòng Bonn",
+            "Dai su quan Viet Nam tai CHLB Duc - Van phong Bonn",
+            "61"
+          ],
+          "en": [
+            "Embassy of Vietnam in Germany - Van phong Bonn",
+            "61"
+          ],
+          "zh": [
+            "越南驻德国 - 波恩办事处大使馆",
+            "61"
+          ]
+        }
+      },
+      {
+        "code": "62",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Campuchia",
+          "en": "Embassy of Vietnam in Cambodia",
+          "zh": "越南驻柬埔寨大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Campuchia",
+            "Dai su quan Viet Nam tai Campuchia",
+            "62"
+          ],
+          "en": [
+            "Embassy of Vietnam in Cambodia",
+            "62"
+          ],
+          "zh": [
+            "越南驻柬埔寨大使馆",
+            "62"
+          ]
+        }
+      },
+      {
+        "code": "63",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Canada",
+          "en": "Embassy of Vietnam in Canada",
+          "zh": "越南驻加拿大大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Canada",
+            "Dai su quan Viet Nam tai Canada",
+            "63"
+          ],
+          "en": [
+            "Embassy of Vietnam in Canada",
+            "63"
+          ],
+          "zh": [
+            "越南驻加拿大大使馆",
+            "63"
+          ]
+        }
+      },
+      {
+        "code": "64",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Canberra - Australia",
+          "en": "Embassy of Vietnam in Canberra - Australia",
+          "zh": "越南驻堪培拉 - 澳大利亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Canberra - Australia",
+            "Dai su quan Viet Nam tai Canberra - Australia",
+            "64"
+          ],
+          "en": [
+            "Embassy of Vietnam in Canberra - Australia",
+            "64"
+          ],
+          "zh": [
+            "越南驻堪培拉 - 澳大利亚大使馆",
+            "64"
+          ]
+        }
+      },
+      {
+        "code": "65",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Cộng hoà Áo",
+          "en": "Embassy of Vietnam in Austria",
+          "zh": "越南驻奥地利大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Cộng hoà Áo",
+            "Dai su quan Viet Nam tai Cong hoa Ao",
+            "65"
+          ],
+          "en": [
+            "Embassy of Vietnam in Austria",
+            "65"
+          ],
+          "zh": [
+            "越南驻奥地利大使馆",
+            "65"
+          ]
+        }
+      },
+      {
+        "code": "66",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Cộng hoà Nam Phi",
+          "en": "Embassy of Vietnam in South Africa",
+          "zh": "越南驻南非大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Cộng hoà Nam Phi",
+            "Dai su quan Viet Nam tai Cong hoa Nam Phi",
+            "66"
+          ],
+          "en": [
+            "Embassy of Vietnam in South Africa",
+            "66"
+          ],
+          "zh": [
+            "越南驻南非大使馆",
+            "66"
+          ]
+        }
+      },
+      {
+        "code": "67",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Cộng hoà Pháp",
+          "en": "Embassy of Vietnam in France",
+          "zh": "越南驻法国大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Cộng hoà Pháp",
+            "Dai su quan Viet Nam tai Cong hoa Phap",
+            "67"
+          ],
+          "en": [
+            "Embassy of Vietnam in France",
+            "67"
+          ],
+          "zh": [
+            "越南驻法国大使馆",
+            "67"
+          ]
+        }
+      },
+      {
+        "code": "68",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Cộng hoà Séc",
+          "en": "Embassy of Vietnam in Czech Republic",
+          "zh": "越南驻捷克大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Cộng hoà Séc",
+            "Dai su quan Viet Nam tai Cong hoa Sec",
+            "68"
+          ],
+          "en": [
+            "Embassy of Vietnam in Czech Republic",
+            "68"
+          ],
+          "zh": [
+            "越南驻捷克大使馆",
+            "68"
+          ]
+        }
+      },
+      {
+        "code": "69",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Cu Ba",
+          "en": "Embassy of Vietnam in Cuba",
+          "zh": "越南驻古巴大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Cu Ba",
+            "Dai su quan Viet Nam tai Cu Ba",
+            "69"
+          ],
+          "en": [
+            "Embassy of Vietnam in Cuba",
+            "69"
+          ],
+          "zh": [
+            "越南驻古巴大使馆",
+            "69"
+          ]
+        }
+      },
+      {
+        "code": "7",
+        "name": {
+          "vi": "Cảng Thuận An",
+          "en": "Thuan An Port",
+          "zh": "顺安港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Thuận An",
+            "Cang Thuan An",
+            "7",
+            "Thuận An",
+            "Thuan An"
+          ],
+          "en": [
+            "Thuan An Port",
+            "7",
+            "Thuan An"
+          ],
+          "zh": [
+            "顺安港",
+            "7",
+            "顺安"
+          ]
+        }
+      },
+      {
+        "code": "70",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Đan Mạch",
+          "en": "Embassy of Vietnam in Denmark",
+          "zh": "越南驻丹麦大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Đan Mạch",
+            "Dai su quan Viet Nam tai Dan Mach",
+            "70"
+          ],
+          "en": [
+            "Embassy of Vietnam in Denmark",
+            "70"
+          ],
+          "zh": [
+            "越南驻丹麦大使馆",
+            "70"
+          ]
+        }
+      },
+      {
+        "code": "701",
+        "name": {
+          "vi": "Tổng lãnh sự quán Việt Nam tại Trùng Khánh - Trung Quốc",
+          "en": "Consulate General of Vietnam in Chongqing - China",
+          "zh": "越南驻重庆 - 中国总领事馆"
+        },
+        "aliases": {
+          "vi": [
+            "Tổng lãnh sự quán Việt Nam tại Trùng Khánh - Trung Quốc",
+            "Tong lanh su quan Viet Nam tai Trung Khanh - Trung Quoc",
+            "701"
+          ],
+          "en": [
+            "Consulate General of Vietnam in Chongqing - China",
+            "701"
+          ],
+          "zh": [
+            "越南驻重庆 - 中国总领事馆",
+            "701"
+          ]
+        }
+      },
+      {
+        "code": "71",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Hà Lan",
+          "en": "Embassy of Vietnam in Netherlands",
+          "zh": "越南驻荷兰大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Hà Lan",
+            "Dai su quan Viet Nam tai Ha Lan",
+            "71"
+          ],
+          "en": [
+            "Embassy of Vietnam in Netherlands",
+            "71"
+          ],
+          "zh": [
+            "越南驻荷兰大使馆",
+            "71"
+          ]
+        }
+      },
+      {
+        "code": "72",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Hàn Quốc",
+          "en": "Embassy of Vietnam in South Korea",
+          "zh": "越南驻韩国大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Hàn Quốc",
+            "Dai su quan Viet Nam tai Han Quoc",
+            "72"
+          ],
+          "en": [
+            "Embassy of Vietnam in South Korea",
+            "72"
+          ],
+          "zh": [
+            "越南驻韩国大使馆",
+            "72"
+          ]
+        }
+      },
+      {
+        "code": "73",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Hung-ga-ri",
+          "en": "Embassy of Vietnam in Hungary",
+          "zh": "越南驻匈牙利大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Hung-ga-ri",
+            "Dai su quan Viet Nam tai Hung-ga-ri",
+            "73"
+          ],
+          "en": [
+            "Embassy of Vietnam in Hungary",
+            "73"
+          ],
+          "zh": [
+            "越南驻匈牙利大使馆",
+            "73"
+          ]
+        }
+      },
+      {
+        "code": "74",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Hy Lạp",
+          "en": "Embassy of Vietnam in Greece",
+          "zh": "越南驻希腊大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Hy Lạp",
+            "Dai su quan Viet Nam tai Hy Lap",
+            "74"
+          ],
+          "en": [
+            "Embassy of Vietnam in Greece",
+            "74"
+          ],
+          "zh": [
+            "越南驻希腊大使馆",
+            "74"
+          ]
+        }
+      },
+      {
+        "code": "75",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại I-rắc",
+          "en": "Embassy of Vietnam in Iraq",
+          "zh": "越南驻伊拉克大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại I-rắc",
+            "Dai su quan Viet Nam tai I-rac",
+            "75"
+          ],
+          "en": [
+            "Embassy of Vietnam in Iraq",
+            "75"
+          ],
+          "zh": [
+            "越南驻伊拉克大使馆",
+            "75"
+          ]
+        }
+      },
+      {
+        "code": "76",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại I-ran",
+          "en": "Embassy of Vietnam in Iran",
+          "zh": "越南驻伊朗大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại I-ran",
+            "Dai su quan Viet Nam tai I-ran",
+            "76"
+          ],
+          "en": [
+            "Embassy of Vietnam in Iran",
+            "76"
+          ],
+          "zh": [
+            "越南驻伊朗大使馆",
+            "76"
+          ]
+        }
+      },
+      {
+        "code": "77",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại I-ta-li-a",
+          "en": "Embassy of Vietnam in Italy",
+          "zh": "越南驻意大利大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại I-ta-li-a",
+            "Dai su quan Viet Nam tai I-ta-li-a",
+            "77"
+          ],
+          "en": [
+            "Embassy of Vietnam in Italy",
+            "77"
+          ],
+          "zh": [
+            "越南驻意大利大使馆",
+            "77"
+          ]
+        }
+      },
+      {
+        "code": "78",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Indonesia",
+          "en": "Embassy of Vietnam in Indonesia",
+          "zh": "越南驻印度尼西亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Indonesia",
+            "Dai su quan Viet Nam tai Indonesia",
+            "78"
+          ],
+          "en": [
+            "Embassy of Vietnam in Indonesia",
+            "78"
+          ],
+          "zh": [
+            "越南驻印度尼西亚大使馆",
+            "78"
+          ]
+        }
+      },
+      {
+        "code": "79",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Israel",
+          "en": "Embassy of Vietnam in Israel",
+          "zh": "越南驻以色列大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Israel",
+            "Dai su quan Viet Nam tai Israel",
+            "79"
+          ],
+          "en": [
+            "Embassy of Vietnam in Israel",
+            "79"
+          ],
+          "zh": [
+            "越南驻以色列大使馆",
+            "79"
+          ]
+        }
+      },
+      {
+        "code": "8",
+        "name": {
+          "vi": "Cảng Tp.Hồ Chí Minh",
+          "en": "Tp.Ho Chi Minh Port",
+          "zh": "胡志明市港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Tp.Hồ Chí Minh",
+            "Cang Tp.Ho Chi Minh",
+            "8",
+            "Tp.Hồ Chí Minh",
+            "Tp.Ho Chi Minh"
+          ],
+          "en": [
+            "Tp.Ho Chi Minh Port",
+            "8",
+            "Tp.Ho Chi Minh"
+          ],
+          "zh": [
+            "胡志明市港",
+            "8",
+            "胡志明市"
+          ]
+        }
+      },
+      {
+        "code": "80",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Kazakhstan",
+          "en": "Embassy of Vietnam in Kazakhstan",
+          "zh": "越南驻哈萨克斯坦大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Kazakhstan",
+            "Dai su quan Viet Nam tai Kazakhstan",
+            "80"
+          ],
+          "en": [
+            "Embassy of Vietnam in Kazakhstan",
+            "80"
+          ],
+          "zh": [
+            "越南驻哈萨克斯坦大使馆",
+            "80"
+          ]
+        }
+      },
+      {
+        "code": "81",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Kuwait",
+          "en": "Embassy of Vietnam in Kuwait",
+          "zh": "越南驻科威特大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Kuwait",
+            "Dai su quan Viet Nam tai Kuwait",
+            "81"
+          ],
+          "en": [
+            "Embassy of Vietnam in Kuwait",
+            "81"
+          ],
+          "zh": [
+            "越南驻科威特大使馆",
+            "81"
+          ]
+        }
+      },
+      {
+        "code": "82",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Lào",
+          "en": "Embassy of Vietnam in Laos",
+          "zh": "越南驻老挝大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Lào",
+            "Dai su quan Viet Nam tai Lao",
+            "82"
+          ],
+          "en": [
+            "Embassy of Vietnam in Laos",
+            "82"
+          ],
+          "zh": [
+            "越南驻老挝大使馆",
+            "82"
+          ]
+        }
+      },
+      {
+        "code": "83",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Li Bi",
+          "en": "Embassy of Vietnam in Libya",
+          "zh": "越南驻利比亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Li Bi",
+            "Dai su quan Viet Nam tai Li Bi",
+            "83"
+          ],
+          "en": [
+            "Embassy of Vietnam in Libya",
+            "83"
+          ],
+          "zh": [
+            "越南驻利比亚大使馆",
+            "83"
+          ]
+        }
+      },
+      {
+        "code": "84",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Malaysia",
+          "en": "Embassy of Vietnam in Malaysia",
+          "zh": "越南驻马来西亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Malaysia",
+            "Dai su quan Viet Nam tai Malaysia",
+            "84"
+          ],
+          "en": [
+            "Embassy of Vietnam in Malaysia",
+            "84"
+          ],
+          "zh": [
+            "越南驻马来西亚大使馆",
+            "84"
+          ]
+        }
+      },
+      {
+        "code": "85",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Mexico",
+          "en": "Embassy of Vietnam in Mexico",
+          "zh": "越南驻墨西哥大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Mexico",
+            "Dai su quan Viet Nam tai Mexico",
+            "85"
+          ],
+          "en": [
+            "Embassy of Vietnam in Mexico",
+            "85"
+          ],
+          "zh": [
+            "越南驻墨西哥大使馆",
+            "85"
+          ]
+        }
+      },
+      {
+        "code": "86",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Mông Cổ",
+          "en": "Embassy of Vietnam in Mongolia",
+          "zh": "越南驻蒙古大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Mông Cổ",
+            "Dai su quan Viet Nam tai Mong Co",
+            "86"
+          ],
+          "en": [
+            "Embassy of Vietnam in Mongolia",
+            "86"
+          ],
+          "zh": [
+            "越南驻蒙古大使馆",
+            "86"
+          ]
+        }
+      },
+      {
+        "code": "87",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Mozambique",
+          "en": "Embassy of Vietnam in Mozambique",
+          "zh": "越南驻莫桑比克大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Mozambique",
+            "Dai su quan Viet Nam tai Mozambique",
+            "87"
+          ],
+          "en": [
+            "Embassy of Vietnam in Mozambique",
+            "87"
+          ],
+          "zh": [
+            "越南驻莫桑比克大使馆",
+            "87"
+          ]
+        }
+      },
+      {
+        "code": "88",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Myanmar",
+          "en": "Embassy of Vietnam in Myanmar",
+          "zh": "越南驻缅甸大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Myanmar",
+            "Dai su quan Viet Nam tai Myanmar",
+            "88"
+          ],
+          "en": [
+            "Embassy of Vietnam in Myanmar",
+            "88"
+          ],
+          "zh": [
+            "越南驻缅甸大使馆",
+            "88"
+          ]
+        }
+      },
+      {
+        "code": "89",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Na-uy",
+          "en": "Embassy of Vietnam in Norway",
+          "zh": "越南驻挪威大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Na-uy",
+            "Dai su quan Viet Nam tai Na-uy",
+            "89"
+          ],
+          "en": [
+            "Embassy of Vietnam in Norway",
+            "89"
+          ],
+          "zh": [
+            "越南驻挪威大使馆",
+            "89"
+          ]
+        }
+      },
+      {
+        "code": "9",
+        "name": {
+          "vi": "Cảng Vạn Gia",
+          "en": "Van Gia Port",
+          "zh": "万嘉港"
+        },
+        "aliases": {
+          "vi": [
+            "Cảng Vạn Gia",
+            "Cang Van Gia",
+            "9",
+            "Vạn Gia",
+            "Van Gia"
+          ],
+          "en": [
+            "Van Gia Port",
+            "9",
+            "Van Gia"
+          ],
+          "zh": [
+            "万嘉港",
+            "9",
+            "万嘉"
+          ]
+        }
+      },
+      {
+        "code": "90",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại New Zealand",
+          "en": "Embassy of Vietnam in New Zealand",
+          "zh": "越南驻新西兰大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại New Zealand",
+            "Dai su quan Viet Nam tai New Zealand",
+            "90"
+          ],
+          "en": [
+            "Embassy of Vietnam in New Zealand",
+            "90"
+          ],
+          "zh": [
+            "越南驻新西兰大使馆",
+            "90"
+          ]
+        }
+      },
+      {
+        "code": "91",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Newdelli - Ấn Độ",
+          "en": "Embassy of Vietnam in New Delhi - India",
+          "zh": "越南驻新德里 - 印度大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Newdelli - Ấn Độ",
+            "Dai su quan Viet Nam tai Newdelli - An Do",
+            "91"
+          ],
+          "en": [
+            "Embassy of Vietnam in New Delhi - India",
+            "91"
+          ],
+          "zh": [
+            "越南驻新德里 - 印度大使馆",
+            "91"
+          ]
+        }
+      },
+      {
+        "code": "92",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Nhật Bản",
+          "en": "Embassy of Vietnam in Japan",
+          "zh": "越南驻日本大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Nhật Bản",
+            "Dai su quan Viet Nam tai Nhat Ban",
+            "92"
+          ],
+          "en": [
+            "Embassy of Vietnam in Japan",
+            "92"
+          ],
+          "zh": [
+            "越南驻日本大使馆",
+            "92"
+          ]
+        }
+      },
+      {
+        "code": "93",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Nigeria",
+          "en": "Embassy of Vietnam in Nigeria",
+          "zh": "越南驻尼日利亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Nigeria",
+            "Dai su quan Viet Nam tai Nigeria",
+            "93"
+          ],
+          "en": [
+            "Embassy of Vietnam in Nigeria",
+            "93"
+          ],
+          "zh": [
+            "越南驻尼日利亚大使馆",
+            "93"
+          ]
+        }
+      },
+      {
+        "code": "94",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Pakistan",
+          "en": "Embassy of Vietnam in Pakistan",
+          "zh": "越南驻巴基斯坦大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Pakistan",
+            "Dai su quan Viet Nam tai Pakistan",
+            "94"
+          ],
+          "en": [
+            "Embassy of Vietnam in Pakistan",
+            "94"
+          ],
+          "zh": [
+            "越南驻巴基斯坦大使馆",
+            "94"
+          ]
+        }
+      },
+      {
+        "code": "95",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Panama",
+          "en": "Embassy of Vietnam in Panama",
+          "zh": "越南驻巴拿马大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Panama",
+            "Dai su quan Viet Nam tai Panama",
+            "95"
+          ],
+          "en": [
+            "Embassy of Vietnam in Panama",
+            "95"
+          ],
+          "zh": [
+            "越南驻巴拿马大使馆",
+            "95"
+          ]
+        }
+      },
+      {
+        "code": "96",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Phần Lan",
+          "en": "Embassy of Vietnam in Finland",
+          "zh": "越南驻芬兰大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Phần Lan",
+            "Dai su quan Viet Nam tai Phan Lan",
+            "96"
+          ],
+          "en": [
+            "Embassy of Vietnam in Finland",
+            "96"
+          ],
+          "zh": [
+            "越南驻芬兰大使馆",
+            "96"
+          ]
+        }
+      },
+      {
+        "code": "97",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Phi-lip-pin",
+          "en": "Embassy of Vietnam in Philippines",
+          "zh": "越南驻菲律宾大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Phi-lip-pin",
+            "Dai su quan Viet Nam tai Phi-lip-pin",
+            "97"
+          ],
+          "en": [
+            "Embassy of Vietnam in Philippines",
+            "97"
+          ],
+          "zh": [
+            "越南驻菲律宾大使馆",
+            "97"
+          ]
+        }
+      },
+      {
+        "code": "98",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Qatar",
+          "en": "Embassy of Vietnam in Qatar",
+          "zh": "越南驻卡塔尔大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Qatar",
+            "Dai su quan Viet Nam tai Qatar",
+            "98"
+          ],
+          "en": [
+            "Embassy of Vietnam in Qatar",
+            "98"
+          ],
+          "zh": [
+            "越南驻卡塔尔大使馆",
+            "98"
+          ]
+        }
+      },
+      {
+        "code": "99",
+        "name": {
+          "vi": "Đại sứ quán Việt Nam tại Ru-ma-ni",
+          "en": "Embassy of Vietnam in Romania",
+          "zh": "越南驻罗马尼亚大使馆"
+        },
+        "aliases": {
+          "vi": [
+            "Đại sứ quán Việt Nam tại Ru-ma-ni",
+            "Dai su quan Viet Nam tai Ru-ma-ni",
+            "99"
+          ],
+          "en": [
+            "Embassy of Vietnam in Romania",
+            "99"
+          ],
+          "zh": [
+            "越南驻罗马尼亚大使馆",
+            "99"
+          ]
+        }
+      }
+    ],
+    "PURPOSE_VOA": [
+      {
+        "code": "4",
+        "name": {
+          "vi": "Du lịch",
+          "en": "Tourism",
+          "zh": "旅游"
+        },
+        "aliases": {
+          "vi": [
+            "Du lịch",
+            "Du lich",
+            "4",
+            "tham quan",
+            "đi du lịch",
+            "di du lich"
+          ],
+          "en": [
+            "Tourism",
+            "4",
+            "travel",
+            "tourist",
+            "sightseeing"
+          ],
+          "zh": [
+            "旅游",
+            "4",
+            "观光"
+          ]
+        }
+      }
+    ],
+    "PRIORITY": [
+      {
+        "code": "9",
+        "name": {
+          "vi": "SVIP",
+          "en": "SVIP",
+          "zh": "SVIP"
+        },
+        "aliases": {
+          "vi": [
+            "SVIP",
+            "9",
+            "s vip",
+            "gói svip",
+            "goi svip"
+          ],
+          "en": [
+            "SVIP",
+            "9",
+            "super vip",
+            "svip package"
+          ],
+          "zh": [
+            "SVIP",
+            "9",
+            "超级vip"
+          ]
+        }
+      },
+      {
+        "code": "10",
+        "name": {
+          "vi": "VIP",
+          "en": "VIP",
+          "zh": "VIP"
+        },
+        "aliases": {
+          "vi": [
+            "VIP",
+            "10",
+            "gói vip",
+            "goi vip"
+          ],
+          "en": [
+            "VIP",
+            "10",
+            "vip package"
+          ],
+          "zh": [
+            "VIP",
+            "10",
+            "贵宾"
+          ]
+        }
+      },
+      {
+        "code": "5",
+        "name": {
+          "vi": "Gói 1",
+          "en": "Package 1",
+          "zh": "套餐1"
+        },
+        "aliases": {
+          "vi": [
+            "Gói 1",
+            "Goi 1",
+            "5"
+          ],
+          "en": [
+            "Package 1",
+            "5"
+          ],
+          "zh": [
+            "套餐1",
+            "5"
+          ]
+        }
+      },
+      {
+        "code": "4",
+        "name": {
+          "vi": "Gói 2",
+          "en": "Package 2",
+          "zh": "套餐2"
+        },
+        "aliases": {
+          "vi": [
+            "Gói 2",
+            "Goi 2",
+            "4"
+          ],
+          "en": [
+            "Package 2",
+            "4"
+          ],
+          "zh": [
+            "套餐2",
+            "4"
+          ]
+        }
+      },
+      {
+        "code": "3",
+        "name": {
+          "vi": "Gói 3",
+          "en": "Package 3",
+          "zh": "套餐3"
+        },
+        "aliases": {
+          "vi": [
+            "Gói 3",
+            "Goi 3",
+            "3"
+          ],
+          "en": [
+            "Package 3",
+            "3"
+          ],
+          "zh": [
+            "套餐3",
+            "3"
+          ]
+        }
+      },
+      {
+        "code": "2",
+        "name": {
+          "vi": "Gói 4",
+          "en": "Package 4",
+          "zh": "套餐4"
+        },
+        "aliases": {
+          "vi": [
+            "Gói 4",
+            "Goi 4",
+            "2"
+          ],
+          "en": [
+            "Package 4",
+            "2"
+          ],
+          "zh": [
+            "套餐4",
+            "2"
+          ]
+        }
+      },
+      {
+        "code": "1",
+        "name": {
+          "vi": "Gói 5",
+          "en": "Package 5",
+          "zh": "套餐5"
+        },
+        "aliases": {
+          "vi": [
+            "Gói 5",
+            "Goi 5",
+            "1"
+          ],
+          "en": [
+            "Package 5",
+            "1"
+          ],
+          "zh": [
+            "套餐5",
+            "1"
+          ]
+        }
+      },
+      {
+        "code": "6",
+        "name": {
+          "vi": "Gói 6",
+          "en": "Package 6",
+          "zh": "套餐6"
+        },
+        "aliases": {
+          "vi": [
+            "Gói 6",
+            "Goi 6",
+            "6"
+          ],
+          "en": [
+            "Package 6",
+            "6"
+          ],
+          "zh": [
+            "套餐6",
+            "6"
+          ]
+        }
+      },
+      {
+        "code": "0",
+        "name": {
+          "vi": "Hồ sơ thường",
+          "en": "Standard application",
+          "zh": "普通申请"
+        },
+        "aliases": {
+          "vi": [
+            "Hồ sơ thường",
+            "Ho so thuong",
+            "0",
+            "gói thường",
+            "goi thuong",
+            "thường",
+            "thuong"
+          ],
+          "en": [
+            "Standard application",
+            "0",
+            "standard",
+            "regular",
+            "normal",
+            "standard package"
+          ],
+          "zh": [
+            "普通申请",
+            "0",
+            "普通",
+            "普通套餐"
+          ]
+        }
+      },
+      {
+        "code": "88",
+        "name": {
+          "vi": "CT1",
+          "en": "CT1",
+          "zh": "CT1"
+        },
+        "aliases": {
+          "vi": [
+            "CT1",
+            "88",
+            "gói CT1"
+          ],
+          "en": [
+            "CT1",
+            "88"
+          ],
+          "zh": [
+            "CT1",
+            "88"
+          ]
+        }
+      },
+      {
+        "code": "89",
+        "name": {
+          "vi": "CT2",
+          "en": "CT2",
+          "zh": "CT2"
+        },
+        "aliases": {
+          "vi": [
+            "CT2",
+            "89"
+          ],
+          "en": [
+            "CT2",
+            "89"
+          ],
+          "zh": [
+            "CT2",
+            "89"
+          ]
+        }
+      }
+    ],
+    "VISA_VALUE": [
+      {
+        "code": "1",
+        "name": {
+          "vi": "Một lần",
+          "en": "Single entry",
+          "zh": "单次入境"
+        },
+        "aliases": {
+          "vi": [
+            "Một lần",
+            "Mot lan",
+            "1",
+            "nhập cảnh một lần",
+            "nhap canh mot lan"
+          ],
+          "en": [
+            "Single entry",
+            "1",
+            "single",
+            "one entry",
+            "one time"
+          ],
+          "zh": [
+            "单次入境",
+            "1",
+            "单次",
+            "一次入境"
+          ]
+        }
+      },
+      {
+        "code": "N",
+        "name": {
+          "vi": "Nhiều lần",
+          "en": "Multiple entries",
+          "zh": "多次入境"
+        },
+        "aliases": {
+          "vi": [
+            "Nhiều lần",
+            "Nhieu lan",
+            "N",
+            "nhập cảnh nhiều lần",
+            "nhap canh nhieu lan"
+          ],
+          "en": [
+            "Multiple entries",
+            "N",
+            "multiple",
+            "multiple entry",
+            "multi entry"
+          ],
+          "zh": [
+            "多次入境",
+            "N",
+            "多次"
+          ]
+        }
+      }
+    ],
+    "VOA_STATUS": [
+      {
+        "code": "NEW",
+        "name": { "vi": "Hồ sơ chờ xử lý", "en": "Waiting for processing", "zh": "等待处理" },
+        "aliases": {
+          "vi": ["hồ sơ chờ xử lý", "chờ xử lý", "cho xu ly", "mới nộp", "vừa tạo", "chưa xử lý"],
+          "en": ["new", "waiting for processing", "not yet processed"],
+          "zh": ["等待处理", "新建"]
+        }
+      },
+      {
+        "code": "PENDING",
+        "name": { "vi": "Cần kiểm tra lại thông tin", "en": "Needs re-verification", "zh": "需重新核查" },
+        "aliases": {
+          "vi": ["cần kiểm tra lại", "can kiem tra lai", "kiểm tra lại thông tin", "thiếu thông tin", "pending", "cần bổ sung"],
+          "en": ["pending", "needs re-verification", "requires re-check"],
+          "zh": ["需重新核查", "待核查"]
+        }
+      },
+      {
+        "code": "DUPPLICATED",
+        "name": { "vi": "Hồ sơ trùng lặp", "en": "Duplicated", "zh": "重复申请" },
+        "aliases": {
+          "vi": ["trùng lặp", "trung lap", "hồ sơ trùng", "bị trùng", "duplicate"],
+          "en": ["duplicated", "duplicate", "duplicated application"],
+          "zh": ["重复申请", "重复"]
+        }
+      },
+      {
+        "code": "VALIDATE",
+        "name": { "vi": "Chờ kiểm duyệt", "en": "Awaiting validation", "zh": "等待审核" },
+        "aliases": {
+          "vi": ["chờ kiểm duyệt", "cho kiem duyet", "đang kiểm duyệt", "validate", "chờ kiểm tra"],
+          "en": ["awaiting validation", "pending validation", "under review"],
+          "zh": ["等待审核", "审核中"]
+        }
+      },
+      {
+        "code": "VALIDATE_V1",
+        "name": { "vi": "Chờ cấp một duyệt", "en": "Awaiting level-1 approval", "zh": "等待一级审批" },
+        "aliases": {
+          "vi": ["chờ cấp một duyệt", "chờ cấp 1 duyệt", "cap mot duyet", "validate v1"],
+          "en": ["awaiting level 1 approval", "pending level 1", "level 1 approval"],
+          "zh": ["等待一级审批"]
+        }
+      },
+      {
+        "code": "VALIDATE_V2",
+        "name": { "vi": "Chờ cấp hai duyệt", "en": "Awaiting level-2 approval", "zh": "等待二级审批" },
+        "aliases": {
+          "vi": ["chờ cấp hai duyệt", "chờ cấp 2 duyệt", "cap hai duyet", "validate v2"],
+          "en": ["awaiting level 2 approval", "pending level 2", "level 2 approval"],
+          "zh": ["等待二级审批"]
+        }
+      },
+      {
+        "code": "PROCESSING",
+        "name": { "vi": "Đang xử lý", "en": "Processing", "zh": "处理中" },
+        "aliases": {
+          "vi": ["đang xử lý", "dang xu ly", "xử lý", "đang làm", "đang tiến hành"],
+          "en": ["processing", "in progress", "being processed"],
+          "zh": ["处理中", "进行中"]
+        }
+      },
+      {
+        "code": "ACCEPTED",
+        "name": { "vi": "Hồ sơ được duyệt", "en": "Accepted", "zh": "已批准" },
+        "aliases": {
+          "vi": ["được duyệt", "duoc duyet", "đã duyệt", "chấp nhận", "accepted", "duyệt rồi"],
+          "en": ["accepted", "approved", "confirmed"],
+          "zh": ["已批准", "通过"]
+        }
+      },
+      {
+        "code": "REJECT",
+        "name": { "vi": "Hồ sơ bị từ chối", "en": "Rejected", "zh": "已拒绝" },
+        "aliases": {
+          "vi": ["bị từ chối", "bi tu choi", "từ chối", "không duyệt", "reject", "bị reject"],
+          "en": ["rejected", "declined", "denied"],
+          "zh": ["已拒绝", "拒绝"]
+        }
+      },
+      {
+        "code": "CANCEL",
+        "name": { "vi": "Hồ sơ hủy", "en": "Cancelled", "zh": "已取消" },
+        "aliases": {
+          "vi": ["đã hủy", "da huy", "hủy", "bị hủy", "cancel", "bị cancel"],
+          "en": ["cancelled", "canceled", "withdrawn"],
+          "zh": ["已取消", "取消"]
+        }
+      }
+    ],
+    "RESULT_STATUS": [
+      {
+        "code": "HAS_RESULT",
+        "name": { "vi": "Có kết quả", "en": "Has result", "zh": "有结果" },
+        "aliases": {
+          "vi": ["có kết quả", "co ket qua", "đã có kết quả", "kết quả rồi", "có kết quả rồi"],
+          "en": ["has result", "with result", "result available", "resulted"],
+          "zh": ["有结果", "已出结果"]
+        }
+      },
+      {
+        "code": "NO_RESULT",
+        "name": { "vi": "Chưa có kết quả", "en": "No result", "zh": "无结果" },
+        "aliases": {
+          "vi": ["chưa có kết quả", "chua co ket qua", "chưa kết quả", "không có kết quả", "chưa ra kết quả"],
+          "en": ["no result", "without result", "pending result", "no result yet"],
+          "zh": ["无结果", "未出结果"]
+        }
+      }
+    ]
+  },
+  "apiMappings": {
+    "PREPARE_CREATE_VOA_APPLICATION": {
+      "intent": "prepare_create_voa_application",
+      "workflowKey": "CREATE_VOA_APPLICATION",
+      "argumentMode": "workflow_slots",
+      "fields": {
+        "purpose": {
+          "target": "PurposeCode",
+          "dictionary": "PURPOSE_VOA"
+        },
+        "purposeCode": {
+          "target": "PurposeCode"
+        },
+        "numberDaysTemporaryStay": {
+          "target": "NumberDaysTemporaryStay",
+          "dictionary": "LIST_DAYS"
+        },
+        "temporaryStayDays": {
+          "target": "NumberDaysTemporaryStay",
+          "dictionary": "LIST_DAYS"
+        },
+        "servicePackage": {
+          "target": "Piority",
+          "dictionary": "PRIORITY"
+        },
+        "package": {
+          "target": "Piority",
+          "dictionary": "PRIORITY"
+        },
+        "piority": {
+          "target": "Piority"
+        },
+        "priority": {
+          "target": "Piority"
+        },
+        "visaValue": {
+          "target": "ValueVisa",
+          "dictionary": "VISA_VALUE"
+        },
+        "valueVisa": {
+          "target": "ValueVisa",
+          "dictionary": "VISA_VALUE"
+        },
+        "placeOfReceiveVisa": {
+          "target": "PlaceOfRecieveVisaCode",
+          "dictionary": "PLACE_OF_RECEIVE_VISA"
+        },
+        "placeOfReceiveVisaCode": {
+          "target": "PlaceOfRecieveVisaCode"
+        },
+        "placeOfRecieveVisaCode": {
+          "target": "PlaceOfRecieveVisaCode"
+        },
+        "fromDateVisa": {
+          "target": "FromDateVisaStr"
+        },
+        "fromDateVisaStr": {
+          "target": "FromDateVisaStr"
+        }
+      },
+      "slotDefaults": {
+        "PurposeCode": "4"
+      }
+    },
+    "GET_VOA_APPLICATION_DETAIL_WITH_RESULT": {
+      "intent": "voa_application_detail",
+      "argumentMode": "flat_arguments",
+      "workflowKey": null,
+      "requiredAnyOf": ["passportNo"],
+      "fields": {
+        "passportNo": {
+          "target": "passportNo"
+        }
+      }
+    },
+    "GET_VOA_APPLICATION_RESULT_STATUS": {
+      "intent": "voa_application_result_status",
+      "argumentMode": "flat_arguments",
+      "workflowKey": null,
+      "requiredFields": [],
+      "fields": {
+        "relativeDateRange": {
+          "target": ["createdDateFrom", "createdDateTo"],
+          "transform": "date_range"
+        },
+        "fromDate": {
+          "target": "createdDateFrom",
+          "transform": "date_ddMMyyyy"
+        },
+        "toDate": {
+          "target": "createdDateTo",
+          "transform": "date_ddMMyyyy"
+        },
+        "applicationStatus": {
+          "target": "status_",
+          "dictionary": "VOA_STATUS"
+        },
+        "resultStatus": {
+          "target": "resultStatus",
+          "dictionary": "RESULT_STATUS"
+        }
+      }
+    }
+  }
+}

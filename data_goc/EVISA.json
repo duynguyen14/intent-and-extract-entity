@@ -1,0 +1,1839 @@
+{
+  "version": "2026-08-15",
+  "module": "EVISA",
+  "dictionaries": {
+    "PURPOSE_EVISA": [
+      {
+        "code": "0",
+        "name": {
+          "vi": "Khác",
+          "en": "Other",
+          "zh": "其他"
+        },
+        "aliases": {
+          "vi": [
+            "khác",
+            "khac"
+          ],
+          "en": [
+            "other",
+            "other purpose"
+          ],
+          "zh": [
+            "其他",
+            "其它"
+          ]
+        }
+      },
+      {
+        "code": "1",
+        "name": {
+          "vi": "Công tác",
+          "en": "Business trip",
+          "zh": "公务"
+        },
+        "aliases": {
+          "vi": [
+            "công tác",
+            "cong tac"
+          ],
+          "en": [
+            "business trip",
+            "official business",
+            "business"
+          ],
+          "zh": [
+            "公务",
+            "出差"
+          ]
+        }
+      },
+      {
+        "code": "10",
+        "name": {
+          "vi": "Lao động",
+          "en": "Employment",
+          "zh": "劳动"
+        },
+        "aliases": {
+          "vi": [
+            "lao động",
+            "lao dong"
+          ],
+          "en": [
+            "employment"
+          ],
+          "zh": [
+            "劳动"
+          ]
+        }
+      },
+      {
+        "code": "101",
+        "name": {
+          "vi": "Giảng dạy",
+          "en": "Teaching",
+          "zh": "教学"
+        },
+        "aliases": {
+          "vi": [
+            "giảng dạy",
+            "giang day"
+          ],
+          "en": [
+            "teaching"
+          ],
+          "zh": [
+            "教学"
+          ]
+        }
+      },
+      {
+        "code": "102",
+        "name": {
+          "vi": "Lên tàu làm việc",
+          "en": "Boarding a vessel for work",
+          "zh": "登船工作"
+        },
+        "aliases": {
+          "vi": [
+            "lên tàu làm việc",
+            "len tau lam viec"
+          ],
+          "en": [
+            "boarding a vessel for work"
+          ],
+          "zh": [
+            "登船工作"
+          ]
+        }
+      },
+      {
+        "code": "103",
+        "name": {
+          "vi": "Đá bóng",
+          "en": "Playing football",
+          "zh": "参加足球活动"
+        },
+        "aliases": {
+          "vi": [
+            "đá bóng",
+            "da bong"
+          ],
+          "en": [
+            "playing football"
+          ],
+          "zh": [
+            "参加足球活动"
+          ]
+        }
+      },
+      {
+        "code": "104",
+        "name": {
+          "vi": "Lên bờ về nước",
+          "en": "Going ashore to return home",
+          "zh": "下船回国"
+        },
+        "aliases": {
+          "vi": [
+            "lên bờ về nước",
+            "len bo ve nuoc"
+          ],
+          "en": [
+            "going ashore to return home"
+          ],
+          "zh": [
+            "下船回国"
+          ]
+        }
+      },
+      {
+        "code": "12",
+        "name": {
+          "vi": "Học tập",
+          "en": "Study",
+          "zh": "学习"
+        },
+        "aliases": {
+          "vi": [
+            "học tập",
+            "hoc tap"
+          ],
+          "en": [
+            "study"
+          ],
+          "zh": [
+            "学习"
+          ]
+        }
+      },
+      {
+        "code": "19",
+        "name": {
+          "vi": "Làm việc tại văn phòng tổ chức Ktế, VH, KT, phi CP",
+          "en": "Working at an economic, cultural, technical or non-governmental organization office",
+          "zh": "在经济、文化、技术或非政府组织办事处工作"
+        },
+        "aliases": {
+          "vi": [
+            "làm việc tại văn phòng tổ chức ktế, vh, kt, phi cp",
+            "lam viec tai van phong to chuc kte, vh, kt, phi cp"
+          ],
+          "en": [
+            "working at an economic, cultural, technical or non-governmental organization office"
+          ],
+          "zh": [
+            "在经济、文化、技术或非政府组织办事处工作"
+          ]
+        }
+      },
+      {
+        "code": "2",
+        "name": {
+          "vi": "Du lịch",
+          "en": "Tourism",
+          "zh": "旅游"
+        },
+        "aliases": {
+          "vi": [
+            "du lịch",
+            "du lich",
+            "tham quan"
+          ],
+          "en": [
+            "tourism",
+            "travel",
+            "tourist"
+          ],
+          "zh": [
+            "旅游",
+            "观光"
+          ]
+        }
+      },
+      {
+        "code": "200",
+        "name": {
+          "vi": "Hỗ trợ kỹ thuật một chương trình tập trung vào âm nhạc và các buổi biểu diễn nghệ thuật.",
+          "en": "Technical support for a program focused on music and performing arts",
+          "zh": "为音乐及表演艺术项目提供技术支持"
+        },
+        "aliases": {
+          "vi": [
+            "hỗ trợ kỹ thuật một chương trình tập trung vào âm nhạc và các buổi biểu diễn nghệ thuật.",
+            "ho tro ky thuat mot chuong trinh tap trung vao am nhac va cac buoi bieu dien nghe thuat."
+          ],
+          "en": [
+            "technical support for a program focused on music and performing arts"
+          ],
+          "zh": [
+            "为音乐及表演艺术项目提供技术支持"
+          ]
+        }
+      },
+      {
+        "code": "22",
+        "name": {
+          "vi": "Hoạt động tình nguyện",
+          "en": "Volunteer activities",
+          "zh": "志愿活动"
+        },
+        "aliases": {
+          "vi": [
+            "hoạt động tình nguyện",
+            "hoat dong tinh nguyen"
+          ],
+          "en": [
+            "volunteer activities"
+          ],
+          "zh": [
+            "志愿活动"
+          ]
+        }
+      },
+      {
+        "code": "25",
+        "name": {
+          "vi": "Là nhân viên tổ bay",
+          "en": "Flight crew member",
+          "zh": "机组人员"
+        },
+        "aliases": {
+          "vi": [
+            "là nhân viên tổ bay",
+            "la nhan vien to bay"
+          ],
+          "en": [
+            "flight crew member"
+          ],
+          "zh": [
+            "机组人员"
+          ]
+        }
+      },
+      {
+        "code": "3",
+        "name": {
+          "vi": "Thương mại",
+          "en": "Trade",
+          "zh": "贸易"
+        },
+        "aliases": {
+          "vi": [
+            "thương mại",
+            "thuong mai"
+          ],
+          "en": [
+            "trade",
+            "commerce",
+            "commercial activities"
+          ],
+          "zh": [
+            "贸易",
+            "商业"
+          ]
+        }
+      },
+      {
+        "code": "38",
+        "name": {
+          "vi": "Ngoại giao",
+          "en": "Diplomatic activities",
+          "zh": "外交活动"
+        },
+        "aliases": {
+          "vi": [
+            "ngoại giao",
+            "ngoai giao"
+          ],
+          "en": [
+            "diplomatic activities"
+          ],
+          "zh": [
+            "外交活动"
+          ]
+        }
+      },
+      {
+        "code": "39",
+        "name": {
+          "vi": "Làm việc",
+          "en": "Work",
+          "zh": "工作"
+        },
+        "aliases": {
+          "vi": [
+            "làm việc",
+            "lam viec"
+          ],
+          "en": [
+            "work"
+          ],
+          "zh": [
+            "工作"
+          ]
+        }
+      },
+      {
+        "code": "4",
+        "name": {
+          "vi": "Tham dự hội nghị, hội thảo",
+          "en": "Attending conferences and seminars",
+          "zh": "参加会议和研讨会"
+        },
+        "aliases": {
+          "vi": [
+            "tham dự hội nghị, hội thảo",
+            "tham du hoi nghi, hoi thao",
+            "hoi nghi",
+            "hoi thao"
+          ],
+          "en": [
+            "attending conferences and seminars",
+            "conference",
+            "seminar"
+          ],
+          "zh": [
+            "参加会议和研讨会",
+            "会议",
+            "研讨会"
+          ]
+        }
+      },
+      {
+        "code": "44",
+        "name": {
+          "vi": "Thực hiện dự án thầu xây dựng",
+          "en": "Implementing a construction contract project",
+          "zh": "实施建筑承包项目"
+        },
+        "aliases": {
+          "vi": [
+            "thực hiện dự án thầu xây dựng",
+            "thuc hien du an thau xay dung"
+          ],
+          "en": [
+            "implementing a construction contract project"
+          ],
+          "zh": [
+            "实施建筑承包项目"
+          ]
+        }
+      },
+      {
+        "code": "5",
+        "name": {
+          "vi": "Thăm thân",
+          "en": "Visiting relatives",
+          "zh": "探亲"
+        },
+        "aliases": {
+          "vi": [
+            "thăm thân",
+            "tham than"
+          ],
+          "en": [
+            "visiting relatives",
+            "family visit"
+          ],
+          "zh": [
+            "探亲",
+            "探望亲属"
+          ]
+        }
+      },
+      {
+        "code": "54",
+        "name": {
+          "vi": "Tham dự Đại lễ Phật đản Liên Hợp quốc (VESAK)",
+          "en": "Attending the United Nations Day of Vesak",
+          "zh": "参加联合国卫塞节庆典"
+        },
+        "aliases": {
+          "vi": [
+            "tham dự đại lễ phật đản liên hợp quốc (vesak)",
+            "tham du dai le phat dan lien hop quoc (vesak)"
+          ],
+          "en": [
+            "attending the united nations day of vesak"
+          ],
+          "zh": [
+            "参加联合国卫塞节庆典"
+          ]
+        }
+      },
+      {
+        "code": "55",
+        "name": {
+          "vi": "Du lịch, thăm thân",
+          "en": "Tourism and visiting relatives",
+          "zh": "旅游、探亲"
+        },
+        "aliases": {
+          "vi": [
+            "du lịch, thăm thân",
+            "du lich, tham than"
+          ],
+          "en": [
+            "tourism and visiting relatives"
+          ],
+          "zh": [
+            "旅游、探亲"
+          ]
+        }
+      },
+      {
+        "code": "59",
+        "name": {
+          "vi": "Thực tập",
+          "en": "Internship",
+          "zh": "实习"
+        },
+        "aliases": {
+          "vi": [
+            "thực tập",
+            "thuc tap"
+          ],
+          "en": [
+            "internship"
+          ],
+          "zh": [
+            "实习"
+          ]
+        }
+      },
+      {
+        "code": "6",
+        "name": {
+          "vi": "Viện trợ",
+          "en": "Aid activities",
+          "zh": "援助活动"
+        },
+        "aliases": {
+          "vi": [
+            "viện trợ",
+            "vien tro"
+          ],
+          "en": [
+            "aid activities"
+          ],
+          "zh": [
+            "援助活动"
+          ]
+        }
+      },
+      {
+        "code": "7",
+        "name": {
+          "vi": "Đầu tư",
+          "en": "Investment",
+          "zh": "投资"
+        },
+        "aliases": {
+          "vi": [
+            "đầu tư",
+            "dau tu"
+          ],
+          "en": [
+            "investment",
+            "invest"
+          ],
+          "zh": [
+            "投资",
+            "投资活动"
+          ]
+        }
+      },
+      {
+        "code": "76",
+        "name": {
+          "vi": "Du lịch",
+          "en": "Tourism",
+          "zh": "旅游"
+        },
+        "aliases": {
+          "vi": [
+            "du lịch",
+            "du lich",
+            "tham quan"
+          ],
+          "en": [
+            "tourism",
+            "travel",
+            "tourist"
+          ],
+          "zh": [
+            "旅游",
+            "观光"
+          ]
+        }
+      },
+      {
+        "code": "78",
+        "name": {
+          "vi": "Xử lý sự cố",
+          "en": "Incident response",
+          "zh": "事故处理"
+        },
+        "aliases": {
+          "vi": [
+            "xử lý sự cố",
+            "xu ly su co"
+          ],
+          "en": [
+            "incident response"
+          ],
+          "zh": [
+            "事故处理"
+          ]
+        }
+      },
+      {
+        "code": "8",
+        "name": {
+          "vi": "Hoạt động báo chí, phóng viên",
+          "en": "Journalism and reporting",
+          "zh": "新闻采访活动"
+        },
+        "aliases": {
+          "vi": [
+            "hoạt động báo chí, phóng viên",
+            "hoat dong bao chi, phong vien"
+          ],
+          "en": [
+            "journalism and reporting"
+          ],
+          "zh": [
+            "新闻采访活动"
+          ]
+        }
+      },
+      {
+        "code": "82",
+        "name": {
+          "vi": "Tham gia thi đấu thể thao",
+          "en": "Participating in sports competitions",
+          "zh": "参加体育比赛"
+        },
+        "aliases": {
+          "vi": [
+            "tham gia thi đấu thể thao",
+            "tham gia thi dau the thao"
+          ],
+          "en": [
+            "participating in sports competitions"
+          ],
+          "zh": [
+            "参加体育比赛"
+          ]
+        }
+      },
+      {
+        "code": "89",
+        "name": {
+          "vi": "Hành nghề luật sư",
+          "en": "Legal practice",
+          "zh": "律师执业"
+        },
+        "aliases": {
+          "vi": [
+            "hành nghề luật sư",
+            "hanh nghe luat su"
+          ],
+          "en": [
+            "legal practice"
+          ],
+          "zh": [
+            "律师执业"
+          ]
+        }
+      }
+    ],
+    "PLACE_OF_RECEIVE_VISA": [
+      {
+        "code": "CCM",
+        "name": {
+          "vi": "Cảng Chân Mây",
+          "en": "Chan May Port",
+          "zh": "真云港"
+        },
+        "aliases": {
+          "vi": [
+            "cảng chân mây",
+            "cang chan may"
+          ],
+          "en": [
+            "chan may port"
+          ],
+          "zh": [
+            "真云港"
+          ]
+        }
+      },
+      {
+        "code": "CDN",
+        "name": {
+          "vi": "Cửa khẩu Cảng Đà Nẵng",
+          "en": "Da Nang Seaport Border Gate",
+          "zh": "岘港港口岸"
+        },
+        "aliases": {
+          "vi": [
+            "cửa khẩu cảng đà nẵng",
+            "cua khau cang da nang"
+          ],
+          "en": [
+            "da nang seaport border gate"
+          ],
+          "zh": [
+            "岘港港口岸"
+          ]
+        }
+      },
+      {
+        "code": "CDO",
+        "name": {
+          "vi": "Cảng Dương Đông",
+          "en": "Duong Dong Port",
+          "zh": "阳东港"
+        },
+        "aliases": {
+          "vi": [
+            "cảng dương đông",
+            "cang duong dong"
+          ],
+          "en": [
+            "duong dong port"
+          ],
+          "zh": [
+            "阳东港"
+          ]
+        }
+      },
+      {
+        "code": "CHG",
+        "name": {
+          "vi": "Cảng Hòn Gai",
+          "en": "Hon Gai Port",
+          "zh": "鸿基港"
+        },
+        "aliases": {
+          "vi": [
+            "cảng hòn gai",
+            "cang hon gai"
+          ],
+          "en": [
+            "hon gai port"
+          ],
+          "zh": [
+            "鸿基港"
+          ]
+        }
+      },
+      {
+        "code": "CHP",
+        "name": {
+          "vi": "Cảng Hải Phòng",
+          "en": "Hai Phong Port",
+          "zh": "海防港"
+        },
+        "aliases": {
+          "vi": [
+            "cảng hải phòng",
+            "cang hai phong"
+          ],
+          "en": [
+            "hai phong port"
+          ],
+          "zh": [
+            "海防港"
+          ]
+        }
+      },
+      {
+        "code": "CNT",
+        "name": {
+          "vi": "Cảng Nha Trang",
+          "en": "Nha Trang Port",
+          "zh": "芽庄港"
+        },
+        "aliases": {
+          "vi": [
+            "cảng nha trang",
+            "cang nha trang"
+          ],
+          "en": [
+            "nha trang port"
+          ],
+          "zh": [
+            "芽庄港"
+          ]
+        }
+      },
+      {
+        "code": "CQN",
+        "name": {
+          "vi": "Cảng Quy Nhơn",
+          "en": "Quy Nhon Port",
+          "zh": "归仁港"
+        },
+        "aliases": {
+          "vi": [
+            "cảng quy nhơn",
+            "cang quy nhon"
+          ],
+          "en": [
+            "quy nhon port"
+          ],
+          "zh": [
+            "归仁港"
+          ]
+        }
+      },
+      {
+        "code": "CSG",
+        "name": {
+          "vi": "Cảng TP.Hồ Chí Minh",
+          "en": "Ho Chi Minh City Ho Chi Minh Port",
+          "zh": "胡志明市港"
+        },
+        "aliases": {
+          "vi": [
+            "cảng tp.hồ chí minh",
+            "cang tp.ho chi minh"
+          ],
+          "en": [
+            "ho chi minh city ho chi minh port"
+          ],
+          "zh": [
+            "胡志明市港"
+          ]
+        }
+      },
+      {
+        "code": "CVT",
+        "name": {
+          "vi": "Cảng Vũng Tàu",
+          "en": "Vung Tau Port",
+          "zh": "头顿港"
+        },
+        "aliases": {
+          "vi": [
+            "cảng vũng tàu",
+            "cang vung tau"
+          ],
+          "en": [
+            "vung tau port"
+          ],
+          "zh": [
+            "头顿港"
+          ]
+        }
+      },
+      {
+        "code": "DLI",
+        "name": {
+          "vi": "Sân bay Quốc tế Liên Khương",
+          "en": "Lien Khuong International Airport",
+          "zh": "莲姜国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế liên khương",
+            "san bay quoc te lien khuong"
+          ],
+          "en": [
+            "lien khuong international airport"
+          ],
+          "zh": [
+            "莲姜国际机场"
+          ]
+        }
+      },
+      {
+        "code": "KBY",
+        "name": {
+          "vi": "Cửa khẩu Bờ Y",
+          "en": "Bo Y Border Gate",
+          "zh": "波伊口岸"
+        },
+        "aliases": {
+          "vi": [
+            "cửa khẩu bờ y",
+            "cua khau bo y"
+          ],
+          "en": [
+            "bo y border gate"
+          ],
+          "zh": [
+            "波伊口岸"
+          ]
+        }
+      },
+      {
+        "code": "KCL",
+        "name": {
+          "vi": "Cửa khẩu Cha Lo",
+          "en": "Cha Lo Border Gate",
+          "zh": "查罗口岸"
+        },
+        "aliases": {
+          "vi": [
+            "cửa khẩu cha lo",
+            "cua khau cha lo"
+          ],
+          "en": [
+            "cha lo border gate"
+          ],
+          "zh": [
+            "查罗口岸"
+          ]
+        }
+      },
+      {
+        "code": "KCT",
+        "name": {
+          "vi": "Cầu Treo",
+          "en": "Cau Treo Border Gate",
+          "zh": "吊桥口岸"
+        },
+        "aliases": {
+          "vi": [
+            "cầu treo",
+            "cau treo"
+          ],
+          "en": [
+            "cau treo border gate"
+          ],
+          "zh": [
+            "吊桥口岸"
+          ]
+        }
+      },
+      {
+        "code": "KHN",
+        "name": {
+          "vi": "Hữu Nghị",
+          "en": "Huu Nghi",
+          "zh": "友谊关"
+        },
+        "aliases": {
+          "vi": [
+            "hữu nghị",
+            "huu nghi"
+          ],
+          "en": [
+            "huu nghi"
+          ],
+          "zh": [
+            "友谊关"
+          ]
+        }
+      },
+      {
+        "code": "KHT",
+        "name": {
+          "vi": "Hà Tiên",
+          "en": "Ha Tien",
+          "zh": "河仙"
+        },
+        "aliases": {
+          "vi": [
+            "hà tiên",
+            "ha tien"
+          ],
+          "en": [
+            "ha tien"
+          ],
+          "zh": [
+            "河仙"
+          ]
+        }
+      },
+      {
+        "code": "KLB",
+        "name": {
+          "vi": "Lao Bảo",
+          "en": "Lao Bao",
+          "zh": "劳保"
+        },
+        "aliases": {
+          "vi": [
+            "lao bảo",
+            "lao bao"
+          ],
+          "en": [
+            "lao bao"
+          ],
+          "zh": [
+            "劳保"
+          ]
+        }
+      },
+      {
+        "code": "KLC",
+        "name": {
+          "vi": "Lào Cai",
+          "en": "Lao Cai",
+          "zh": "老街"
+        },
+        "aliases": {
+          "vi": [
+            "lào cai",
+            "lao cai"
+          ],
+          "en": [
+            "lao cai"
+          ],
+          "zh": [
+            "老街"
+          ]
+        }
+      },
+      {
+        "code": "KLL",
+        "name": {
+          "vi": "CK La Lay",
+          "en": "La Lay Border Gate",
+          "zh": "拉莱口岸"
+        },
+        "aliases": {
+          "vi": [
+            "ck la lay"
+          ],
+          "en": [
+            "la lay border gate"
+          ],
+          "zh": [
+            "拉莱口岸"
+          ]
+        }
+      },
+      {
+        "code": "KMB",
+        "name": {
+          "vi": "Mộc Bài",
+          "en": "Moc Bai",
+          "zh": "木牌"
+        },
+        "aliases": {
+          "vi": [
+            "mộc bài",
+            "moc bai"
+          ],
+          "en": [
+            "moc bai"
+          ],
+          "zh": [
+            "木牌"
+          ]
+        }
+      },
+      {
+        "code": "KMC",
+        "name": {
+          "vi": "Móng Cái",
+          "en": "Mong Cai",
+          "zh": "芒街"
+        },
+        "aliases": {
+          "vi": [
+            "móng cái",
+            "mong cai"
+          ],
+          "en": [
+            "mong cai"
+          ],
+          "zh": [
+            "芒街"
+          ]
+        }
+      },
+      {
+        "code": "KNC",
+        "name": {
+          "vi": "Cửa khẩu Nậm Cắn",
+          "en": "Nam Can Border Gate",
+          "zh": "南干口岸"
+        },
+        "aliases": {
+          "vi": [
+            "cửa khẩu nậm cắn",
+            "cua khau nam can"
+          ],
+          "en": [
+            "nam can border gate"
+          ],
+          "zh": [
+            "南干口岸"
+          ]
+        }
+      },
+      {
+        "code": "KNM",
+        "name": {
+          "vi": "Cửa khẩu Na Mèo",
+          "en": "Na Meo Border Gate",
+          "zh": "那猫口岸"
+        },
+        "aliases": {
+          "vi": [
+            "cửa khẩu na mèo",
+            "cua khau na meo"
+          ],
+          "en": [
+            "na meo border gate"
+          ],
+          "zh": [
+            "那猫口岸"
+          ]
+        }
+      },
+      {
+        "code": "KST",
+        "name": {
+          "vi": "Sông Tiền",
+          "en": "Song Tien Border Gate",
+          "zh": "前江口岸"
+        },
+        "aliases": {
+          "vi": [
+            "sông tiền",
+            "song tien"
+          ],
+          "en": [
+            "song tien border gate"
+          ],
+          "zh": [
+            "前江口岸"
+          ]
+        }
+      },
+      {
+        "code": "KTB",
+        "name": {
+          "vi": "CK Tịnh Biên",
+          "en": "Tinh Bien Border Gate",
+          "zh": "静边口岸"
+        },
+        "aliases": {
+          "vi": [
+            "ck tịnh biên",
+            "ck tinh bien"
+          ],
+          "en": [
+            "tinh bien border gate"
+          ],
+          "zh": [
+            "静边口岸"
+          ]
+        }
+      },
+      {
+        "code": "KTR",
+        "name": {
+          "vi": "Cửa khẩu Tây Trang",
+          "en": "Tay Trang Border Gate",
+          "zh": "西庄口岸"
+        },
+        "aliases": {
+          "vi": [
+            "cửa khẩu tây trang",
+            "cua khau tay trang"
+          ],
+          "en": [
+            "tay trang border gate"
+          ],
+          "zh": [
+            "西庄口岸"
+          ]
+        }
+      },
+      {
+        "code": "KXM",
+        "name": {
+          "vi": "CK Xa Mat",
+          "en": "Xa Mat Border Gate",
+          "zh": "沙马口岸"
+        },
+        "aliases": {
+          "vi": [
+            "ck xa mat"
+          ],
+          "en": [
+            "xa mat border gate"
+          ],
+          "zh": [
+            "沙马口岸"
+          ]
+        }
+      },
+      {
+        "code": "SCB",
+        "name": {
+          "vi": "Sân bay Quốc tế Cát Bi",
+          "en": "Cat Bi International Airport",
+          "zh": "吉碑国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế cát bi",
+            "san bay quoc te cat bi"
+          ],
+          "en": [
+            "cat bi international airport"
+          ],
+          "zh": [
+            "吉碑国际机场"
+          ]
+        }
+      },
+      {
+        "code": "SCR",
+        "name": {
+          "vi": "Sân bay Quốc tế Cam Ranh",
+          "en": "Cam Ranh International Airport",
+          "zh": "金兰国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế cam ranh",
+            "san bay quoc te cam ranh"
+          ],
+          "en": [
+            "cam ranh international airport"
+          ],
+          "zh": [
+            "金兰国际机场"
+          ]
+        }
+      },
+      {
+        "code": "SCT",
+        "name": {
+          "vi": "Sân bay Quốc tế Cần Thơ",
+          "en": "Can Tho International Airport",
+          "zh": "芹苴国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế cần thơ",
+            "san bay quoc te can tho"
+          ],
+          "en": [
+            "can tho international airport"
+          ],
+          "zh": [
+            "芹苴国际机场"
+          ]
+        }
+      },
+      {
+        "code": "SDN",
+        "name": {
+          "vi": "SBQT Đà Nẵng",
+          "en": "Da Nang International Airport",
+          "zh": "岘港国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sbqt đà nẵng",
+            "sbqt da nang"
+          ],
+          "en": [
+            "da nang international airport"
+          ],
+          "zh": [
+            "岘港国际机场"
+          ]
+        }
+      },
+      {
+        "code": "SNB",
+        "name": {
+          "vi": "SBQT Nội Bài",
+          "en": "Noi Bai International Airport",
+          "zh": "内排国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sbqt nội bài",
+            "sbqt noi bai"
+          ],
+          "en": [
+            "noi bai international airport"
+          ],
+          "zh": [
+            "内排国际机场"
+          ]
+        }
+      },
+      {
+        "code": "SPB",
+        "name": {
+          "vi": "Sân bay Quốc tế Phú Bài",
+          "en": "Phu Bai International Airport",
+          "zh": "富牌国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế phú bài",
+            "san bay quoc te phu bai"
+          ],
+          "en": [
+            "phu bai international airport"
+          ],
+          "zh": [
+            "富牌国际机场"
+          ]
+        }
+      },
+      {
+        "code": "SPQ",
+        "name": {
+          "vi": "Sân bay Quốc tế Phú Quốc",
+          "en": "Phu Quoc International Airport",
+          "zh": "富国国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế phú quốc",
+            "san bay quoc te phu quoc"
+          ],
+          "en": [
+            "phu quoc international airport"
+          ],
+          "zh": [
+            "富国国际机场"
+          ]
+        }
+      },
+      {
+        "code": "STS",
+        "name": {
+          "vi": "SBQT Tân Sơn Nhất",
+          "en": "Tan Son Nhat International Airport",
+          "zh": "新山一国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sbqt tân sơn nhất",
+            "sbqt tan son nhat"
+          ],
+          "en": [
+            "tan son nhat international airport"
+          ],
+          "zh": [
+            "新山一国际机场"
+          ]
+        }
+      },
+      {
+        "code": "SVD",
+        "name": {
+          "vi": "Sân bay Quốc tế Vân Đồn",
+          "en": "Van Don International Airport",
+          "zh": "云屯国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế vân đồn",
+            "san bay quoc te van don"
+          ],
+          "en": [
+            "van don international airport"
+          ],
+          "zh": [
+            "云屯国际机场"
+          ]
+        }
+      },
+      {
+        "code": "UIH",
+        "name": {
+          "vi": "Sân bay Quốc tế Phù Cát",
+          "en": "Phu Cat International Airport",
+          "zh": "符吉国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế phù cát",
+            "san bay quoc te phu cat"
+          ],
+          "en": [
+            "phu cat international airport"
+          ],
+          "zh": [
+            "符吉国际机场"
+          ]
+        }
+      },
+      {
+        "code": "VII",
+        "name": {
+          "vi": "Sân bay Quốc tế Vinh",
+          "en": "Vinh International Airport",
+          "zh": "荣市国际机场"
+        },
+        "aliases": {
+          "vi": [
+            "sân bay quốc tế vinh",
+            "san bay quoc te vinh"
+          ],
+          "en": [
+            "vinh international airport"
+          ],
+          "zh": [
+            "荣市国际机场"
+          ]
+        }
+      }
+    ],
+    "PRIORITY": [
+      {
+        "code": "9",
+        "name": {
+          "vi": "SVIP",
+          "en": "SVIP",
+          "zh": "SVIP"
+        },
+        "aliases": {
+          "vi": [
+            "svip",
+            "s vip"
+          ],
+          "en": [
+            "svip",
+            "super vip"
+          ],
+          "zh": [
+            "svip"
+          ]
+        }
+      },
+      {
+        "code": "5",
+        "name": {
+          "vi": "VIP",
+          "en": "VIP",
+          "zh": "VIP"
+        },
+        "aliases": {
+          "vi": [
+            "vip"
+          ],
+          "en": [
+            "vip",
+            "vip package"
+          ],
+          "zh": [
+            "vip"
+          ]
+        }
+      },
+      {
+        "code": "4",
+        "name": {
+          "vi": "Gói 1",
+          "en": "Package 1",
+          "zh": "套餐1"
+        },
+        "aliases": {
+          "vi": [
+            "gói 1",
+            "goi 1"
+          ],
+          "en": [
+            "package 1"
+          ],
+          "zh": [
+            "套餐1"
+          ]
+        }
+      },
+      {
+        "code": "3",
+        "name": {
+          "vi": "Gói 2",
+          "en": "Package 2",
+          "zh": "套餐2"
+        },
+        "aliases": {
+          "vi": [
+            "gói 2",
+            "goi 2"
+          ],
+          "en": [
+            "package 2"
+          ],
+          "zh": [
+            "套餐2"
+          ]
+        }
+      },
+      {
+        "code": "6",
+        "name": {
+          "vi": "Gói 6",
+          "en": "Package 6",
+          "zh": "套餐6"
+        },
+        "aliases": {
+          "vi": [
+            "gói 6",
+            "goi 6"
+          ],
+          "en": [
+            "package 6"
+          ],
+          "zh": [
+            "套餐6"
+          ]
+        }
+      },
+      {
+        "code": "2",
+        "name": {
+          "vi": "Gói 3",
+          "en": "Package 3",
+          "zh": "套餐3"
+        },
+        "aliases": {
+          "vi": [
+            "gói 3",
+            "goi 3"
+          ],
+          "en": [
+            "package 3"
+          ],
+          "zh": [
+            "套餐3"
+          ]
+        }
+      },
+      {
+        "code": "1",
+        "name": {
+          "vi": "Gói 4",
+          "en": "Package 4",
+          "zh": "套餐4"
+        },
+        "aliases": {
+          "vi": [
+            "gói 4",
+            "goi 4"
+          ],
+          "en": [
+            "package 4"
+          ],
+          "zh": [
+            "套餐4"
+          ]
+        }
+      },
+      {
+        "code": "0",
+        "name": {
+          "vi": "Gói 5",
+          "en": "Package 5",
+          "zh": "套餐5"
+        },
+        "aliases": {
+          "vi": [
+            "gói 5",
+            "goi 5"
+          ],
+          "en": [
+            "package 5"
+          ],
+          "zh": [
+            "套餐5"
+          ]
+        }
+      }
+    ],
+    "LIST_DAYS_EVISA": [
+      {
+        "code": "30",
+        "name": {
+          "vi": "30 ngày",
+          "en": "30 days",
+          "zh": "30天"
+        },
+        "aliases": {
+          "vi": [
+            "30 ngày",
+            "30 ngay",
+            "30"
+          ],
+          "en": [
+            "30 days",
+            "30"
+          ],
+          "zh": [
+            "30天",
+            "30"
+          ]
+        }
+      },
+      {
+        "code": "60",
+        "name": {
+          "vi": "60 ngày",
+          "en": "60 days",
+          "zh": "60天"
+        },
+        "aliases": {
+          "vi": [
+            "60 ngày",
+            "60 ngay",
+            "60"
+          ],
+          "en": [
+            "60 days",
+            "60"
+          ],
+          "zh": [
+            "60天",
+            "60"
+          ]
+        }
+      },
+      {
+        "code": "90",
+        "name": {
+          "vi": "90 ngày",
+          "en": "90 days",
+          "zh": "90天"
+        },
+        "aliases": {
+          "vi": [
+            "90 ngày",
+            "90 ngay",
+            "90"
+          ],
+          "en": [
+            "90 days",
+            "90"
+          ],
+          "zh": [
+            "90天",
+            "90"
+          ]
+        }
+      }
+    ],
+    "VISA_VALUE": [
+      {
+        "code": "1",
+        "name": {
+          "vi": "Một lần",
+          "en": "Single entry",
+          "zh": "单次入境"
+        },
+        "aliases": {
+          "vi": [
+            "một lần",
+            "mot lan"
+          ],
+          "en": [
+            "single entry"
+          ],
+          "zh": [
+            "单次入境"
+          ]
+        }
+      },
+      {
+        "code": "N",
+        "name": {
+          "vi": "Nhiều lần",
+          "en": "Multiple entries",
+          "zh": "多次入境"
+        },
+        "aliases": {
+          "vi": [
+            "nhiều lần",
+            "nhieu lan"
+          ],
+          "en": [
+            "multiple entries"
+          ],
+          "zh": [
+            "多次入境"
+          ]
+        }
+      }
+    ]
+  },
+  "dictionaries_status": {
+    "EVISA_STATUS": [
+      {
+        "code": "PENDING",
+        "name": { "vi": "Cần bổ sung thông tin", "en": "Needs additional info", "zh": "需补充信息" },
+        "aliases": {
+          "vi": ["cần bổ sung", "can bo sung", "thiếu thông tin", "bổ sung thông tin", "pending"],
+          "en": ["pending", "needs additional info", "requires more info"],
+          "zh": ["需补充信息", "待补充"]
+        }
+      },
+      {
+        "code": "VALIDATE",
+        "name": { "vi": "Chờ gửi đi", "en": "Awaiting submission", "zh": "等待提交" },
+        "aliases": {
+          "vi": ["chờ gửi đi", "cho gui di", "chờ gửi", "validate", "chưa gửi"],
+          "en": ["awaiting submission", "pending submission", "validate"],
+          "zh": ["等待提交", "待提交"]
+        }
+      },
+      {
+        "code": "NEW",
+        "name": { "vi": "Chờ kiểm duyệt", "en": "Awaiting review", "zh": "等待审核" },
+        "aliases": {
+          "vi": ["chờ kiểm duyệt", "cho kiem duyet", "đang chờ duyệt", "chưa kiểm duyệt"],
+          "en": ["awaiting review", "pending review", "new"],
+          "zh": ["等待审核", "待审核"]
+        }
+      },
+      {
+        "code": "PD_API",
+        "name": { "vi": "Đang đăng ký tự động", "en": "Auto-registering", "zh": "自动注册中" },
+        "aliases": {
+          "vi": ["đang đăng ký tự động", "dang dang ky tu dong", "tự động đăng ký", "pd api"],
+          "en": ["auto-registering", "auto registering", "pd api"],
+          "zh": ["自动注册中"]
+        }
+      },
+      {
+        "code": "PROCESSING",
+        "name": { "vi": "Đang xử lý bên A08", "en": "Processing at A08", "zh": "A08处理中" },
+        "aliases": {
+          "vi": ["đang xử lý bên a08", "dang xu ly ben a08", "đang xử lý", "processing", "xử lý tự động"],
+          "en": ["processing", "processing at a08", "in progress"],
+          "zh": ["A08处理中", "处理中"]
+        }
+      },
+      {
+        "code": "PENDING_PAYMENT",
+        "name": { "vi": "Chờ thanh toán", "en": "Pending payment", "zh": "等待付款" },
+        "aliases": {
+          "vi": ["chờ thanh toán", "cho thanh toan", "chưa thanh toán", "cần thanh toán"],
+          "en": ["pending payment", "waiting payment", "unpaid"],
+          "zh": ["等待付款", "待付款"]
+        }
+      },
+      {
+        "code": "PD_PAYMENT_API",
+        "name": { "vi": "Đang thanh toán tự động", "en": "Auto-paying", "zh": "自动付款中" },
+        "aliases": {
+          "vi": ["đang thanh toán tự động", "dang thanh toan tu dong", "thanh toán tự động"],
+          "en": ["auto-paying", "auto paying"],
+          "zh": ["自动付款中"]
+        }
+      },
+      {
+        "code": "PAID",
+        "name": { "vi": "Đã thanh toán", "en": "Paid", "zh": "已付款" },
+        "aliases": {
+          "vi": ["đã thanh toán", "da thanh toan", "thanh toán rồi", "paid"],
+          "en": ["paid", "payment done", "payment completed"],
+          "zh": ["已付款", "已支付"]
+        }
+      },
+      {
+        "code": "PD_PAID_API",
+        "name": { "vi": "Đang lấy kết quả tự động", "en": "Auto-fetching result", "zh": "自动获取结果中" },
+        "aliases": {
+          "vi": ["đang lấy kết quả tự động", "lay ket qua tu dong", "tự động lấy kết quả"],
+          "en": ["auto-fetching result", "auto fetching"],
+          "zh": ["自动获取结果中"]
+        }
+      },
+      {
+        "code": "PAID_ERROR",
+        "name": { "vi": "Thanh toán lỗi", "en": "Payment error", "zh": "付款错误" },
+        "aliases": {
+          "vi": ["thanh toán lỗi", "thanh toan loi", "lỗi thanh toán", "lỗi payment", "paid error"],
+          "en": ["payment error", "paid error", "payment failed"],
+          "zh": ["付款错误", "支付失败"]
+        }
+      },
+      {
+        "code": "REJECT",
+        "name": { "vi": "Hồ sơ bị từ chối", "en": "Rejected", "zh": "已拒绝" },
+        "aliases": {
+          "vi": ["bị từ chối", "bi tu choi", "từ chối", "không duyệt", "reject"],
+          "en": ["rejected", "declined", "denied"],
+          "zh": ["已拒绝", "拒绝"]
+        }
+      },
+      {
+        "code": "ACCEPTED",
+        "name": { "vi": "Hồ sơ được duyệt", "en": "Accepted", "zh": "已批准" },
+        "aliases": {
+          "vi": ["được duyệt", "duoc duyet", "đã duyệt", "chấp nhận", "accepted"],
+          "en": ["accepted", "approved", "confirmed"],
+          "zh": ["已批准", "通过"]
+        }
+      }
+    ],
+    "RESULT_STATUS": [
+      {
+        "code": "HAS_RESULT",
+        "name": { "vi": "Có kết quả", "en": "Has result", "zh": "有结果" },
+        "aliases": {
+          "vi": ["có kết quả", "co ket qua", "đã có kết quả", "kết quả rồi", "có kết quả rồi"],
+          "en": ["has result", "with result", "result available", "resulted"],
+          "zh": ["有结果", "已出结果"]
+        }
+      },
+      {
+        "code": "NO_RESULT",
+        "name": { "vi": "Chưa có kết quả", "en": "No result", "zh": "无结果" },
+        "aliases": {
+          "vi": ["chưa có kết quả", "chua co ket qua", "chưa kết quả", "không có kết quả", "chưa ra kết quả"],
+          "en": ["no result", "without result", "pending result", "no result yet"],
+          "zh": ["无结果", "未出结果"]
+        }
+      }
+    ]
+  },
+  "apiMappings": {
+    "PREPARE_CREATE_EVISA_APPLICATION": {
+      "intent": "prepare_create_evisa_application",
+      "workflowKey": "CREATE_EVISA_APPLICATION",
+      "argumentMode": "workflow_slots",
+      "fields": {
+        "purpose": {
+          "target": "PurposeCode",
+          "dictionary": "PURPOSE_EVISA"
+        },
+        "purposeCode": {
+          "target": "PurposeCode"
+        },
+        "numberDaysTemporaryStay": {
+          "target": "NumberDaysTemporaryStay",
+          "dictionary": "LIST_DAYS_EVISA"
+        },
+        "servicePackage": {
+          "target": "Piority",
+          "dictionary": "PRIORITY"
+        },
+        "piority": {
+          "target": "Piority"
+        },
+        "placeOfReceiveVisa": {
+          "target": "PlaceOfRecieveVisaCode",
+          "dictionary": "PLACE_OF_RECEIVE_VISA"
+        },
+        "visaValue": {
+          "target": "ValueVisa",
+          "dictionary": "VISA_VALUE"
+        },
+        "valueVisa": {
+          "target": "ValueVisa"
+        }
+      }
+    },
+    "GET_EVISA_APPLICATION_DETAIL_WITH_RESULT": {
+      "intent": "evisa_application_detail",
+      "argumentMode": "flat_arguments",
+      "workflowKey": null,
+      "requiredAnyOf": ["passportNo"],
+      "fields": {
+        "passportNo": {
+          "target": "passportNo"
+        }
+      }
+    },
+    "GET_EVISA_APPLICATION_RESULT_STATUS": {
+      "intent": "evisa_application_result_status",
+      "argumentMode": "flat_arguments",
+      "workflowKey": null,
+      "requiredFields": [],
+      "fields": {
+        "relativeDateRange": {
+          "target": ["createdDateFrom", "createdDateTo"],
+          "transform": "date_range"
+        },
+        "fromDate": {
+          "target": "createdDateFrom",
+          "transform": "date_ddMMyyyy"
+        },
+        "toDate": {
+          "target": "createdDateTo",
+          "transform": "date_ddMMyyyy"
+        },
+        "applicationStatus": {
+          "target": "status_",
+          "dictionary": "EVISA_STATUS"
+        },
+        "resultStatus": {
+          "target": "resultStatus",
+          "dictionary": "RESULT_STATUS"
+        }
+      }
+    }
+  }
+}
